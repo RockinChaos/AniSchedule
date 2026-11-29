@@ -6521,6 +6521,7 @@
       "Comedy",
       "Romance"
     ],
+    "episodes": 12,
     "duration": 24,
     "seasonYear": 2026,
     "coverImage": {
@@ -9358,10 +9359,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 9,
-          "airingAt": 1795975200
-        },
         {
           "episode": 10,
           "airingAt": 1796580000
