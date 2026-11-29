@@ -7203,6 +7203,80 @@
     "unaired": true
   },
   {
+    "id": 213052,
+    "idMal": 64374,
+    "title": {
+      "romaji": "Dengeki Daisy",
+      "native": "電撃デイジー"
+    },
+    "format": "TV",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213052-RzCXgG576ilW.jpg",
+      "color": "#fec950"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799505000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800109800
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800714600
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801319400
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801924200
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802529000
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803133800
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803738600
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804343400
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804948200
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805553000
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806157800
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 213068,
     "idMal": 64344,
     "title": {
