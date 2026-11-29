@@ -6052,10 +6052,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 9,
-          "airingAt": 1795969200
-        },
-        {
           "episode": 10,
           "airingAt": 1796574000
         },
@@ -6860,10 +6856,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 9,
-          "airingAt": 1795968300
-        },
-        {
           "episode": 10,
           "airingAt": 1796573100
         },
@@ -6987,36 +6979,6 @@
         {
           "episode": 12,
           "airingAt": 1798129680
-        }
-      ]
-    }
-  },
-  {
-    "id": 212667,
-    "idMal": 64298,
-    "title": {
-      "romaji": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
-      "english": "The Lonely Snow Widow and the Cursed Ring",
-      "native": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪"
-    },
-    "format": "ONA",
-    "genres": [
-      "Hentai",
-      "Supernatural"
-    ],
-    "duration": 7,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212667-8g5ktyrx34Yl.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212667-8g5ktyrx34Yl.jpg",
-      "color": "#ff00a1"
-    },
-    "isAdult": true,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 8,
-          "airingAt": 1795968300
         }
       ]
     }
@@ -9190,10 +9152,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 9,
-          "airingAt": 1795969020
-        },
-        {
           "episode": 10,
           "airingAt": 1796573820
         },
@@ -10068,6 +10026,80 @@
         {
           "episode": 2,
           "airingAt": 1801148400
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
+    "id": 220422,
+    "idMal": 65584,
+    "title": {
+      "romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+      "native": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～"
+    },
+    "format": "TV",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220422-82UpI3c4CIPS.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220422-82UpI3c4CIPS.jpg",
+      "color": "#f1d6ae"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799326500
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799931300
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800536100
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801140900
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801745700
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802350500
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802955300
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803560100
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804164900
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804769700
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805374500
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805979300
         }
       ]
     },
