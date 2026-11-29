@@ -865,72 +865,77 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 8,
-          "airingAt": 1796547600
+          "episode": 7,
+          "airingAt": 1796547600,
+          "delayed": true
         },
         {
-          "episode": 9,
+          "episode": 8,
           "airingAt": 1797152400
         },
         {
-          "episode": 10,
+          "episode": 9,
           "airingAt": 1797757200
         },
         {
-          "episode": 11,
+          "episode": 10,
           "airingAt": 1798362000
         },
         {
-          "episode": 12,
+          "episode": 11,
           "airingAt": 1798966800
         },
         {
-          "episode": 13,
+          "episode": 12,
           "airingAt": 1799571600
         },
         {
-          "episode": 14,
+          "episode": 13,
           "airingAt": 1800176400
         },
         {
-          "episode": 15,
+          "episode": 14,
           "airingAt": 1800781200
         },
         {
-          "episode": 16,
+          "episode": 15,
           "airingAt": 1801386000
         },
         {
-          "episode": 17,
+          "episode": 16,
           "airingAt": 1801990800
         },
         {
-          "episode": 18,
+          "episode": 17,
           "airingAt": 1802595600
         },
         {
-          "episode": 19,
+          "episode": 18,
           "airingAt": 1803200400
         },
         {
-          "episode": 20,
+          "episode": 19,
           "airingAt": 1803805200
         },
         {
-          "episode": 21,
+          "episode": 20,
           "airingAt": 1804410000
         },
         {
-          "episode": 22,
+          "episode": 21,
           "airingAt": 1805014800
         },
         {
-          "episode": 23,
+          "episode": 22,
           "airingAt": 1805619600
         },
         {
-          "episode": 24,
+          "episode": 23,
           "airingAt": 1806224400
+        },
+        {
+          "episode": 24,
+          "airingAt": 1806829200
         }
       ]
     }
