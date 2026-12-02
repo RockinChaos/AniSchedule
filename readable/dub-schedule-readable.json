@@ -2011,8 +2011,9 @@
     "romaji": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
     "english": "The Prince of Tennis II U-17 WORLD CUP: The Final Tryouts",
     "native": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
-    "delayedFrom": "0001-01-01T16:00:00Z",
-    "delayedUntil": "0001-01-01T16:00:00Z",
+    "delayedText": "Delayed",
+    "delayedFrom": "2026-12-02T16:00:00Z",
+    "delayedUntil": "2026-12-09T16:00:00Z",
     "episodeDate": "2026-12-02T16:00:00Z",
     "episodeNumber": 8,
     "episodes": 13,
@@ -2050,7 +2051,7 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 9,
+              "episode": 8,
               "airingAt": "2026-12-09T16:00:00Z"
             }
           ]
