@@ -3296,6 +3296,81 @@
     }
   },
   {
+    "id": 197095,
+    "idMal": 62188,
+    "title": {
+      "romaji": "Kaketa Tsuki no Mercedes",
+      "native": "欠けた月のメルセデス"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx197095-DkwWaBqiNTlY.jpg",
+      "color": "#5093c9"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799566200
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800171000
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800775800
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801380600
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801985400
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802590200
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803195000
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803799800
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804404600
+        },
+        {
+          "episode": 10,
+          "airingAt": 1805009400
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805614200
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806219000
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 197619,
     "idMal": 62311,
     "title": {
@@ -3439,6 +3514,84 @@
         }
       ]
     }
+  },
+  {
+    "id": 198728,
+    "idMal": 62483,
+    "title": {
+      "romaji": "Kaze wo Tsugumono",
+      "native": "風を継ぐもの"
+    },
+    "format": "TV",
+    "genres": [
+      "Action"
+    ],
+    "episodes": 13,
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-vuqIf9HHt6s7.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx198728-vuqIf9HHt6s7.jpg",
+      "color": "#5da1e4"
+    },
+    "isAdult": false,
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198728-1l9S59E7b5QI.jpg",
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799591400
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800196200
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800801000
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801405800
+        },
+        {
+          "episode": 5,
+          "airingAt": 1802010600
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802615400
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803220200
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803825000
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804429800
+        },
+        {
+          "episode": 10,
+          "airingAt": 1805034600
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805639400
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806244200
+        },
+        {
+          "episode": 13,
+          "airingAt": 1806849000
+        }
+      ]
+    },
+    "unaired": true
   },
   {
     "id": 199007,
@@ -6309,6 +6462,82 @@
         {
           "episode": 12,
           "airingAt": 1805724000
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
+    "id": 207328,
+    "idMal": 63424,
+    "title": {
+      "romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+      "english": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+      "native": "悠久の愚者アズリーの、賢者のすゝめ"
+    },
+    "format": "TV",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance",
+      "Supernatural"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207328-IukfCTafnp3u.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207328-IukfCTafnp3u.jpg",
+      "color": "#50c9fe"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799499600
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800104400
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800709200
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801314000
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801918800
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802523600
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803128400
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803733200
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804338000
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804942800
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805547600
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806152400
         }
       ]
     },
