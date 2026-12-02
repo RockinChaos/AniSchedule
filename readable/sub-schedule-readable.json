@@ -735,10 +735,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 9,
-          "airingAt": 1796214600
-        },
-        {
           "episode": 10,
           "airingAt": 1796819400
         },
@@ -2147,6 +2143,80 @@
         }
       ]
     }
+  },
+  {
+    "id": 185699,
+    "idMal": 60555,
+    "title": {
+      "romaji": "Ramen Aka Neko: Sono ni",
+      "native": "ラーメン赤猫 其の二"
+    },
+    "format": "TV",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185699-LBNuYhvjYoHB.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185699-LBNuYhvjYoHB.jpg",
+      "color": "#e4865d"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799569800
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800174600
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800779400
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801384200
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801989000
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802593800
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803198600
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803803400
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804408200
+        },
+        {
+          "episode": 10,
+          "airingAt": 1805013000
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805617800
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806222600
+        }
+      ]
+    },
+    "unaired": true
   },
   {
     "id": 185756,
@@ -10669,6 +10739,82 @@
         {
           "episode": 25,
           "airingAt": 1814047200
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
+    "id": 219866,
+    "idMal": 65437,
+    "title": {
+      "romaji": "Isekai Douraku ni Akitara",
+      "native": "異世界道楽に飽きたら"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219866-c3SfrQJC1B4c.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219866-c3SfrQJC1B4c.png",
+      "color": "#28a1e4"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799334000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799938800
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800543600
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801148400
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801753200
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802358000
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802962800
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803567600
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804172400
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804777200
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805382000
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805986800
         }
       ]
     },
