@@ -2710,10 +2710,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 9,
-          "airingAt": 1796308200
-        },
-        {
           "episode": 10,
           "airingAt": 1796913000
         },
@@ -8940,6 +8936,80 @@
         {
           "episode": 12,
           "airingAt": 1806166800
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
+    "id": 214055,
+    "idMal": 64608,
+    "title": {
+      "romaji": "Toratsugumi: Tsugumi Project",
+      "native": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214055-TiRmRTuElSJb.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214055-TiRmRTuElSJb.jpg",
+      "color": "#aec9e4"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799332200
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799937000
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800541800
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801146600
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801751400
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802356200
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802961000
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803565800
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804170600
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804775400
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805380200
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805985000
         }
       ]
     },
