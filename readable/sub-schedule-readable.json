@@ -3267,6 +3267,83 @@
     }
   },
   {
+    "id": 194030,
+    "idMal": 61756,
+    "title": {
+      "romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "native": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Ecchi",
+      "Fantasy",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-vUznQtK7kodY.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx194030-vUznQtK7kodY.jpg",
+      "color": "#e45050"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799324700
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799929500
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800534300
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801139100
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801743900
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802348700
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802953500
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803558300
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804163100
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804767900
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805372700
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805977500
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 194207,
     "idMal": 62039,
     "title": {
@@ -4250,6 +4327,7 @@
       "Mystery"
     ],
     "episodes": 1,
+    "duration": 119,
     "seasonYear": 2026,
     "coverImage": {
       "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200929-dx3hnftE7K7C.jpg",
@@ -5006,10 +5084,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 22,
-          "airingAt": 1796396400
-        },
         {
           "episode": 23,
           "airingAt": 1797001200
