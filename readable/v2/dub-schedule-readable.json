@@ -504,24 +504,29 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 22,
-          "airingAt": 1796918400
+          "episode": 21,
+          "airingAt": 1796918400,
+          "delayed": true
         },
         {
-          "episode": 23,
+          "episode": 22,
           "airingAt": 1797523200
         },
         {
-          "episode": 24,
+          "episode": 23,
           "airingAt": 1798128000
         },
         {
-          "episode": 25,
+          "episode": 24,
           "airingAt": 1798732800
         },
         {
-          "episode": 26,
+          "episode": 25,
           "airingAt": 1799337600
+        },
+        {
+          "episode": 26,
+          "airingAt": 1799942400
         }
       ]
     }
@@ -2117,24 +2122,29 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 8,
-          "airingAt": 1796922000
+          "episode": 7,
+          "airingAt": 1796922000,
+          "delayed": true
         },
         {
-          "episode": 9,
+          "episode": 8,
           "airingAt": 1797526800
         },
         {
-          "episode": 10,
+          "episode": 9,
           "airingAt": 1798131600
         },
         {
-          "episode": 11,
+          "episode": 10,
           "airingAt": 1798736400
         },
         {
-          "episode": 12,
+          "episode": 11,
           "airingAt": 1799341200
+        },
+        {
+          "episode": 12,
+          "airingAt": 1799946000
         }
       ]
     }
