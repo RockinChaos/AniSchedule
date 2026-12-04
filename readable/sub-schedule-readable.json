@@ -3357,10 +3357,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 10,
-          "airingAt": 1796392800
-        },
-        {
           "episode": 11,
           "airingAt": 1796997600
         },
@@ -9959,6 +9955,80 @@
         }
       ]
     }
+  },
+  {
+    "id": 217433,
+    "title": {
+      "romaji": "Mera×Death: Shinigami to Boku no Ijou na Koi",
+      "native": "メラ×デス 死神と僕の異常な恋"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217433-FMRlzJZ64Yzw.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217433-FMRlzJZ64Yzw.jpg",
+      "color": "#e428a1"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799154000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799758800
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800363600
+        },
+        {
+          "episode": 4,
+          "airingAt": 1800968400
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801573200
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802178000
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802782800
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803387600
+        },
+        {
+          "episode": 9,
+          "airingAt": 1803992400
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804597200
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805202000
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805806800
+        }
+      ]
+    },
+    "unaired": true
   },
   {
     "id": 217458,
