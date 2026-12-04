@@ -6312,6 +6312,81 @@
     }
   },
   {
+    "id": 206798,
+    "idMal": 63350,
+    "title": {
+      "romaji": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+      "native": "同居している剣聖の女師匠が可愛すぎて毎日幸せです"
+    },
+    "format": "TV",
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Fantasy",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206798-l3AEHqEbKlUi.png",
+      "color": "#f1865d"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1798992300
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799597100
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800201900
+        },
+        {
+          "episode": 4,
+          "airingAt": 1800806700
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801411500
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802016300
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802621100
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803225900
+        },
+        {
+          "episode": 9,
+          "airingAt": 1803830700
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804435500
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805040300
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805645100
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 206814,
     "idMal": 63367,
     "title": {
@@ -10788,6 +10863,79 @@
         {
           "episode": 25,
           "airingAt": 1814047200
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
+    "id": 219621,
+    "idMal": 65326,
+    "title": {
+      "romaji": "Hagure Idol: Jigoku-hen",
+      "english": "Booty Royale: Never Go Down Without a Fight!",
+      "native": "はぐれアイドル 地獄変"
+    },
+    "format": "TV",
+    "genres": [
+      "Action"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219621-1Knelst55abX.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219621-1Knelst55abX.jpg",
+      "color": "#e49343"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1798992300
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799597100
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800201900
+        },
+        {
+          "episode": 4,
+          "airingAt": 1800806700
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801411500
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802016300
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802621100
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803225900
+        },
+        {
+          "episode": 9,
+          "airingAt": 1803830700
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804435500
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805040300
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805645100
         }
       ]
     },
