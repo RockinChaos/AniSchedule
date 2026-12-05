@@ -5123,10 +5123,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 35,
-          "airingAt": 1796508000
-        },
-        {
           "episode": 36,
           "airingAt": 1797112800
         },
@@ -5221,6 +5217,10 @@
         {
           "episode": 59,
           "airingAt": 1811023200
+        },
+        {
+          "episode": 60,
+          "airingAt": 1811628000
         }
       ]
     }
@@ -8326,10 +8326,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 10,
-          "airingAt": 1796508000
-        },
-        {
           "episode": 11,
           "airingAt": 1797112800
         },
@@ -8424,6 +8420,10 @@
         {
           "episode": 34,
           "airingAt": 1811023200
+        },
+        {
+          "episode": 35,
+          "airingAt": 1811628000
         }
       ]
     }
@@ -10455,10 +10455,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 10,
-          "airingAt": 1796508000
-        },
         {
           "episode": 11,
           "airingAt": 1797112800
