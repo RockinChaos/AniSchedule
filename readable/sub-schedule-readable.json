@@ -154,10 +154,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 1364,
-          "airingAt": 1796455800
-        },
-        {
           "episode": 1365,
           "airingAt": 1797060600
         },
@@ -252,6 +248,10 @@
         {
           "episode": 1388,
           "airingAt": 1810971000
+        },
+        {
+          "episode": 1389,
+          "airingAt": 1811575800
         }
       ]
     }
@@ -7498,10 +7498,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 10,
-          "airingAt": 1796455740
-        },
         {
           "episode": 11,
           "airingAt": 1797060540
