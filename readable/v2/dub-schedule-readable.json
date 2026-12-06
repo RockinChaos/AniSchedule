@@ -630,10 +630,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 10,
-          "airingAt": 1796565600
-        },
-        {
           "episode": 11,
           "airingAt": 1797170400
         },
@@ -1462,11 +1458,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 6,
-          "airingAt": 1796567400,
-          "delayed": true
-        },
-        {
           "episode": 7,
           "airingAt": 1797172200
         },
@@ -1893,10 +1884,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 10,
-          "airingAt": 1796567400
-        },
-        {
           "episode": 11,
           "airingAt": 1797172200
         },
@@ -2107,43 +2094,43 @@
       "nodes": [
         {
           "episode": 11,
-          "airingAt": 1797087600
-        },
-        {
-          "episode": 12,
-          "airingAt": 1797692400
-        },
-        {
-          "episode": 13,
           "airingAt": 1798297200
         },
         {
-          "episode": 14,
+          "episode": 12,
           "airingAt": 1798902000
         },
         {
-          "episode": 15,
+          "episode": 13,
           "airingAt": 1799506800
         },
         {
-          "episode": 16,
+          "episode": 14,
           "airingAt": 1800111600
         },
         {
-          "episode": 17,
+          "episode": 15,
           "airingAt": 1800716400
         },
         {
-          "episode": 18,
+          "episode": 16,
           "airingAt": 1801321200
         },
         {
-          "episode": 19,
+          "episode": 17,
           "airingAt": 1801926000
         },
         {
-          "episode": 20,
+          "episode": 18,
           "airingAt": 1802530800
+        },
+        {
+          "episode": 19,
+          "airingAt": 1803135600
+        },
+        {
+          "episode": 20,
+          "airingAt": 1803740400
         }
       ]
     }
@@ -2175,10 +2162,6 @@
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/212888-ZsnNegBCKXQq.jpg",
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 11,
-          "airingAt": 1796567400
-        },
         {
           "episode": 12,
           "airingAt": 1797172200
