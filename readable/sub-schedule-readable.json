@@ -4309,10 +4309,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 10,
-          "airingAt": 1796562000
-        },
-        {
           "episode": 11,
           "airingAt": 1797166800
         },
@@ -8662,6 +8658,81 @@
         {
           "episode": 12,
           "airingAt": 1806157800
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
+    "id": 213497,
+    "idMal": 64467,
+    "title": {
+      "romaji": "Sudachi no Maoujou",
+      "native": "すだちの魔王城"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213497-bi5uWSWWtGmH.jpg",
+      "color": "#50bbf1"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799069400
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799674200
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800279000
+        },
+        {
+          "episode": 4,
+          "airingAt": 1800883800
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801488600
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802093400
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802698200
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803303000
+        },
+        {
+          "episode": 9,
+          "airingAt": 1803907800
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804512600
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805117400
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805722200
         }
       ]
     },
