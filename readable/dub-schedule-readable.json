@@ -2071,7 +2071,8 @@
     "delayedFrom": "2026-11-29T14:30:00Z",
     "delayedUntil": "2026-12-06T14:30:00Z",
     "episodeDate": "2026-12-06T14:30:00Z",
-    "episodeNumber": 6,
+    "episodeNumber": 7,
+    "subtractedEpisodeNumber": 6,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2105,7 +2106,15 @@
         "airingSchedule": {
           "nodes": [
             {
+              "episode": 6,
+              "airingAt": "2026-12-06T14:30:00Z"
+            },
+            {
               "episode": 7,
+              "airingAt": "2026-12-06T14:30:00Z"
+            },
+            {
+              "episode": 8,
               "airingAt": "2026-12-13T14:30:00Z"
             }
           ]
