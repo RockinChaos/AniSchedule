@@ -9244,6 +9244,75 @@
     }
   },
   {
+    "id": 214537,
+    "title": {
+      "romaji": "Cardfight!! Vanguard Veil Lift",
+      "native": "カードファイト!! ヴァンガード ベールリフト"
+    },
+    "format": "TV",
+    "genres": [],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214537-dskUyweQXUPE.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214537-dskUyweQXUPE.jpg",
+      "color": "#e40d28"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799449200
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800054000
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800658800
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801263600
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801868400
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802473200
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803078000
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803682800
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804287600
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804892400
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805497200
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806102000
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 214593,
     "idMal": 64717,
     "title": {
@@ -9544,63 +9613,63 @@
       "nodes": [
         {
           "episode": 12,
-          "airingAt": 1797163200
-        },
-        {
-          "episode": 13,
           "airingAt": 1797768000
         },
         {
-          "episode": 14,
+          "episode": 13,
           "airingAt": 1798372800
         },
         {
-          "episode": 15,
+          "episode": 14,
           "airingAt": 1798977600
         },
         {
-          "episode": 16,
+          "episode": 15,
           "airingAt": 1799582400
         },
         {
-          "episode": 17,
+          "episode": 16,
           "airingAt": 1800187200
         },
         {
-          "episode": 18,
+          "episode": 17,
           "airingAt": 1800792000
         },
         {
-          "episode": 19,
+          "episode": 18,
           "airingAt": 1801396800
         },
         {
-          "episode": 20,
+          "episode": 19,
           "airingAt": 1802001600
         },
         {
-          "episode": 21,
+          "episode": 20,
           "airingAt": 1802606400
         },
         {
-          "episode": 22,
+          "episode": 21,
           "airingAt": 1803211200
         },
         {
-          "episode": 23,
+          "episode": 22,
           "airingAt": 1803816000
         },
         {
-          "episode": 24,
+          "episode": 23,
           "airingAt": 1804420800
         },
         {
-          "episode": 25,
+          "episode": 24,
           "airingAt": 1805025600
         },
         {
-          "episode": 26,
+          "episode": 25,
           "airingAt": 1805630400
+        },
+        {
+          "episode": 26,
+          "airingAt": 1806235200
         }
       ]
     }
@@ -10588,10 +10657,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 10,
-          "airingAt": 1796612400
-        },
         {
           "episode": 11,
           "airingAt": 1797217200
