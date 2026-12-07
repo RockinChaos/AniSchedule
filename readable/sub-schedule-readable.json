@@ -9228,6 +9228,80 @@
     }
   },
   {
+    "id": 214461,
+    "idMal": 64665,
+    "title": {
+      "romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu",
+      "native": "真の聖女である私は追放されました。だからこの国はもう終わりです"
+    },
+    "format": "TV",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214461-CDL87KmAgfe8.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214461-CDL87KmAgfe8.png",
+      "color": "#f1ae43"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799589600
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800194400
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800799200
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801404000
+        },
+        {
+          "episode": 5,
+          "airingAt": 1802008800
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802613600
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803218400
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803823200
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804428000
+        },
+        {
+          "episode": 10,
+          "airingAt": 1805032800
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805637600
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806242400
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 214537,
     "title": {
       "romaji": "Cardfight!! Vanguard Veil Lift",
