@@ -327,6 +327,64 @@
     "addedAt": "2026-10-01T16:30:22Z"
   },
   {
+    "title": "Dark Summoner to Dekiteiru",
+    "route": "dark-summoner-to-dekiteiru",
+    "romaji": "Dark Summoner to Dekiteiru",
+    "english": "I'm Dating a Dark Summoner!",
+    "native": "ダークサモナーとデキている",
+    "delayedFrom": "0001-01-01T17:00:00Z",
+    "delayedUntil": "0001-01-01T17:00:00Z",
+    "episodeDate": "2026-12-30T17:00:00Z",
+    "episodeNumber": 1,
+    "episodes": 12,
+    "lengthMin": 12,
+    "mediaTypes": [
+      {
+        "name": "TV Short",
+        "route": "tv-short"
+      }
+    ],
+    "unaired": true,
+    "media": {
+      "media": {
+        "id": 208025,
+        "idMal": 63509,
+        "title": {
+          "romaji": "Dark Summoner to Dekiteiru",
+          "english": "I'm Dating a Dark Summoner",
+          "native": "ダークサモナーとデキている"
+        },
+        "format": "TV_SHORT",
+        "genres": [
+          "Comedy",
+          "Ecchi",
+          "Fantasy",
+          "Romance"
+        ],
+        "episodes": 12,
+        "duration": 12,
+        "seasonYear": 2026,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208025-JKvqWNr8rz8l.jpg",
+          "color": "#fff1ae"
+        },
+        "isAdult": false,
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/208025-s7hcRQO7kwmH.jpg",
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2026-12-30T17:00:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2026-12-30T17:00:00Z"
+  },
+  {
     "title": "Demons' Crest",
     "route": "demons-crest",
     "romaji": "Demons' Crest",
