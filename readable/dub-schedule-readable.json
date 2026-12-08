@@ -1227,7 +1227,7 @@
     "native": "マロニエ王国の七人の騎士",
     "delayedText": "Delayed",
     "delayedFrom": "2026-12-12T15:00:00Z",
-    "delayedUntil": "0001-01-01T15:00:00Z",
+    "delayedUntil": "2032-01-01T00:00:00.000Z",
     "episodeDate": "2026-12-12T15:00:00Z",
     "episodeNumber": 11,
     "episodes": 20,
@@ -1239,6 +1239,7 @@
       }
     ],
     "unaired": false,
+    "delayedIndefinitely": true,
     "media": {
       "media": {
         "id": 212799,
@@ -1267,7 +1268,7 @@
           "nodes": [
             {
               "episode": 11,
-              "airingAt": "2026-12-12T15:00:00Z"
+              "airingAt": "2032-01-01T00:00:00Z"
             }
           ]
         }
