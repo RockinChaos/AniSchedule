@@ -11101,6 +11101,64 @@
     "unaired": true
   },
   {
+    "id": 219548,
+    "idMal": 65323,
+    "title": {
+      "romaji": "Spirit Circle",
+      "english": "Spirit Circle",
+      "native": "スピリットサークル"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Romance",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "episodes": 18,
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-TJDkwN6I2ahO.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219548-TJDkwN6I2ahO.png",
+      "color": "#e4865d"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1798362000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1798362000
+        },
+        {
+          "episode": 3,
+          "airingAt": 1798362000
+        },
+        {
+          "episode": 4,
+          "airingAt": 1798362000
+        },
+        {
+          "episode": 5,
+          "airingAt": 1798362000
+        },
+        {
+          "episode": 6,
+          "airingAt": 1798362000
+        },
+        {
+          "episode": 7,
+          "airingAt": 1829898000
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 219621,
     "idMal": 65326,
     "title": {
