@@ -5721,6 +5721,7 @@
     "idMal": 59637,
     "title": {
       "romaji": "Huo Wang",
+      "english": "Huo Wang",
       "native": "火旺"
     },
     "format": "ONA",
@@ -5732,10 +5733,11 @@
       "Supernatural"
     ],
     "episodes": 18,
+    "seasonYear": 2027,
     "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205907-cVBg9IZbVXPE.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205907-cVBg9IZbVXPE.jpg",
-      "color": "#780d0d"
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205907-kwoIib8HTf1r.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205907-kwoIib8HTf1r.jpg",
+      "color": "#e4bbae"
     },
     "isAdult": false,
     "airingSchedule": {
@@ -11581,6 +11583,33 @@
         {
           "episode": 12,
           "airingAt": 1805979300
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
+    "id": 220813,
+    "title": {
+      "romaji": "Datte Boku wa",
+      "english": "Because I Am...",
+      "native": "だって僕は"
+    },
+    "format": "MUSIC",
+    "genres": [],
+    "episodes": 1,
+    "duration": 4,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220813-AeOBFEooA5HH.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220813-AeOBFEooA5HH.jpg",
+      "color": "#4378f1"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1796817720
         }
       ]
     },
