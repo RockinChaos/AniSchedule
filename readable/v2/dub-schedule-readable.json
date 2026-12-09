@@ -139,28 +139,24 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 8,
+          "episode": 9,
           "airingAt": 1797427800
         },
         {
-          "episode": 9,
+          "episode": 10,
           "airingAt": 1798032600
         },
         {
-          "episode": 10,
+          "episode": 11,
           "airingAt": 1798637400
         },
         {
-          "episode": 11,
+          "episode": 12,
           "airingAt": 1799242200
         },
         {
-          "episode": 12,
-          "airingAt": 1799847000
-        },
-        {
           "episode": 13,
-          "airingAt": 1800451800
+          "airingAt": 1799847000
         }
       ]
     }
@@ -315,10 +311,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 8,
-          "airingAt": 1796835600
-        },
-        {
           "episode": 9,
           "airingAt": 1797440400
         },
@@ -377,41 +369,6 @@
     }
   },
   {
-    "id": 171026,
-    "idMal": 57369,
-    "title": {
-      "romaji": "Paripi Koumei: Road To Summer Sonia",
-      "english": "Ya Boy Kongming! Road to Summer Sonia",
-      "native": "パリピ孔明 Road to Summer Sonia"
-    },
-    "format": "MOVIE",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Music",
-      "Supernatural"
-    ],
-    "episodes": 1,
-    "duration": 120,
-    "seasonYear": 2024,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171026-vGW0uvrXjrxn.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx171026-vGW0uvrXjrxn.jpg",
-      "color": "#43d6ff"
-    },
-    "isAdult": false,
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171026-vqC1SfOtSfgW.jpg",
-    "unaired": true,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 1,
-          "airingAt": 1796835600
-        }
-      ]
-    }
-  },
-  {
     "id": 172192,
     "idMal": 57612,
     "title": {
@@ -437,10 +394,6 @@
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172192-jibcmb7wdbzk.jpg",
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 10,
-          "airingAt": 1796836500
-        },
         {
           "episode": 11,
           "airingAt": 1797441300
@@ -479,24 +432,20 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 8,
+          "episode": 9,
           "airingAt": 1797426000
         },
         {
-          "episode": 9,
+          "episode": 10,
           "airingAt": 1798030800
         },
         {
-          "episode": 10,
+          "episode": 11,
           "airingAt": 1798635600
         },
         {
-          "episode": 11,
-          "airingAt": 1799240400
-        },
-        {
           "episode": 12,
-          "airingAt": 1799845200
+          "airingAt": 1799240400
         }
       ]
     }
@@ -569,15 +518,15 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 8,
+          "episode": 9,
           "airingAt": 1797434100
         },
         {
-          "episode": 9,
+          "episode": 10,
           "airingAt": 1798038900
         },
         {
-          "episode": 10,
+          "episode": 11,
           "airingAt": 1798643700
         }
       ]
@@ -1286,24 +1235,20 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 9,
+          "episode": 10,
           "airingAt": 1797436800
         },
         {
-          "episode": 10,
+          "episode": 11,
           "airingAt": 1798041600
         },
         {
-          "episode": 11,
+          "episode": 12,
           "airingAt": 1798646400
         },
         {
-          "episode": 12,
-          "airingAt": 1799251200
-        },
-        {
           "episode": 13,
-          "airingAt": 1799856000
+          "airingAt": 1799251200
         }
       ]
     }
@@ -1837,10 +1782,6 @@
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206949-c5hfhixdgvy5.jpg",
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 4,
-          "airingAt": 1796835600
-        },
         {
           "episode": 5,
           "airingAt": 1797440400
