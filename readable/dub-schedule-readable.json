@@ -1150,8 +1150,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 7,
-              "airingAt": "2026-12-09T15:15:00Z"
+              "episode": 8,
+              "airingAt": "2026-12-16T15:15:00Z"
             }
           ]
         }
@@ -1847,7 +1847,8 @@
     "delayedFrom": "2026-12-02T13:00:00Z",
     "delayedUntil": "2026-12-09T13:00:00Z",
     "episodeDate": "2026-12-09T13:00:00Z",
-    "episodeNumber": 7,
+    "episodeNumber": 8,
+    "subtractedEpisodeNumber": 7,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1884,7 +1885,15 @@
         "airingSchedule": {
           "nodes": [
             {
+              "episode": 7,
+              "airingAt": "2026-12-09T13:00:00Z"
+            },
+            {
               "episode": 8,
+              "airingAt": "2026-12-09T13:00:00Z"
+            },
+            {
+              "episode": 9,
               "airingAt": "2026-12-16T13:00:00Z"
             }
           ]
