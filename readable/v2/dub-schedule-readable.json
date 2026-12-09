@@ -382,6 +382,41 @@
     }
   },
   {
+    "id": 171026,
+    "idMal": 57369,
+    "title": {
+      "romaji": "Paripi Koumei: Road To Summer Sonia",
+      "english": "Ya Boy Kongming! Road to Summer Sonia",
+      "native": "パリピ孔明 Road to Summer Sonia"
+    },
+    "format": "MOVIE",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Music",
+      "Supernatural"
+    ],
+    "episodes": 1,
+    "duration": 120,
+    "seasonYear": 2024,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171026-vGW0uvrXjrxn.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx171026-vGW0uvrXjrxn.jpg",
+      "color": "#43d6ff"
+    },
+    "isAdult": false,
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171026-vqC1SfOtSfgW.jpg",
+    "unaired": true,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1796835600
+        }
+      ]
+    }
+  },
+  {
     "id": 172192,
     "idMal": 57612,
     "title": {
