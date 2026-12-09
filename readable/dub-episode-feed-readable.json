@@ -1,5 +1,38 @@
 [
   {
+    "id": 206949,
+    "idMal": 63382,
+    "format": "TV",
+    "duration": 24,
+    "episode": {
+      "aired": 4,
+      "airedAt": "2026-12-09T17:00:00Z",
+      "addedAt": "2026-12-09T17:00:01Z"
+    }
+  },
+  {
+    "id": 171026,
+    "idMal": 57369,
+    "format": "MOVIE",
+    "duration": 120,
+    "episode": {
+      "aired": 1,
+      "airedAt": "2026-12-09T17:00:00Z",
+      "addedAt": "2026-12-09T17:00:01Z"
+    }
+  },
+  {
+    "id": 159042,
+    "idMal": 53913,
+    "format": "ONA",
+    "duration": 23,
+    "episode": {
+      "aired": 8,
+      "airedAt": "2026-12-09T17:00:00Z",
+      "addedAt": "2026-12-09T17:00:01Z"
+    }
+  },
+  {
     "id": 199068,
     "idMal": 62534,
     "format": "TV",
