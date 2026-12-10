@@ -666,7 +666,8 @@
     "delayedFrom": "2026-12-03T17:00:00Z",
     "delayedUntil": "2026-12-10T17:00:00Z",
     "episodeDate": "2026-12-10T17:00:00Z",
-    "episodeNumber": 7,
+    "episodeNumber": 8,
+    "subtractedEpisodeNumber": 7,
     "episodes": 12,
     "lengthMin": 24,
     "mediaTypes": [
@@ -702,7 +703,15 @@
         "airingSchedule": {
           "nodes": [
             {
+              "episode": 7,
+              "airingAt": "2026-12-10T17:00:00Z"
+            },
+            {
               "episode": 8,
+              "airingAt": "2026-12-10T17:00:00Z"
+            },
+            {
+              "episode": 9,
               "airingAt": "2026-12-17T17:00:00Z"
             }
           ]
@@ -2445,7 +2454,8 @@
     "delayedFrom": "2026-12-03T16:00:00Z",
     "delayedUntil": "2026-12-10T16:00:00Z",
     "episodeDate": "2026-12-10T16:00:00Z",
-    "episodeNumber": 21,
+    "episodeNumber": 22,
+    "subtractedEpisodeNumber": 21,
     "episodes": 26,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2481,7 +2491,15 @@
         "airingSchedule": {
           "nodes": [
             {
+              "episode": 21,
+              "airingAt": "2026-12-10T16:00:00Z"
+            },
+            {
               "episode": 22,
+              "airingAt": "2026-12-10T16:00:00Z"
+            },
+            {
+              "episode": 23,
               "airingAt": "2026-12-17T16:00:00Z"
             }
           ]
