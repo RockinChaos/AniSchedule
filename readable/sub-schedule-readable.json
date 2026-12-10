@@ -1022,35 +1022,6 @@
     }
   },
   {
-    "id": 161680,
-    "idMal": 55003,
-    "title": {
-      "romaji": "1LDK+JK Ikinari Doukyo? Micchaku!? Hatsu Ecchi!!?",
-      "native": "1LDK＋J系 いきなり同居？密着！？初エッチ！！？"
-    },
-    "format": "OVA",
-    "genres": [
-      "Hentai",
-      "Romance"
-    ],
-    "duration": 16,
-    "seasonYear": 2023,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161680-NjggzN5hw0UL.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx161680-NjggzN5hw0UL.jpg",
-      "color": "#e4c9ae"
-    },
-    "isAdult": true,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 9,
-          "airingAt": 1796914800
-        }
-      ]
-    }
-  },
-  {
     "id": 165159,
     "idMal": 56566,
     "title": {
@@ -4186,10 +4157,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 10,
-          "airingAt": 1796914800
-        },
-        {
           "episode": 11,
           "airingAt": 1797519600
         },
@@ -4271,38 +4238,6 @@
         }
       ]
     }
-  },
-  {
-    "id": 200929,
-    "idMal": 62844,
-    "title": {
-      "romaji": "Kusuriya no Hitorigoto: Bouhi no Hihou",
-      "english": "The Apothecary Diaries: The Late Lady’s Treasure",
-      "native": "薬屋のひとりごと 亡妃の秘宝"
-    },
-    "format": "MOVIE",
-    "genres": [
-      "Drama",
-      "Mystery"
-    ],
-    "episodes": 1,
-    "duration": 119,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200929-dx3hnftE7K7C.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx200929-dx3hnftE7K7C.jpg",
-      "color": "#e4bba1"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 1,
-          "airingAt": 1796914800
-        }
-      ]
-    },
-    "unaired": true
   },
   {
     "id": 202079,
@@ -7769,10 +7704,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 11,
-          "airingAt": 1796914800
-        },
-        {
           "episode": 12,
           "airingAt": 1797519600
         }
@@ -8836,10 +8767,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 11,
-          "airingAt": 1796914560
-        },
-        {
           "episode": 12,
           "airingAt": 1797519360
         },
@@ -9349,10 +9276,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 20,
-          "airingAt": 1796914800
-        },
         {
           "episode": 21,
           "airingAt": 1797213600
@@ -10500,16 +10423,11 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 1,
-          "airingAt": 1796914800
-        },
-        {
           "episode": 2,
           "airingAt": 1802358000
         }
       ]
-    },
-    "unaired": true
+    }
   },
   {
     "id": 218008,
@@ -11566,6 +11484,33 @@
         {
           "episode": 12,
           "airingAt": 1805979300
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
+    "id": 220855,
+    "title": {
+      "romaji": "Tirori Mix (2026)",
+      "native": "ティロリミックス (2026)"
+    },
+    "format": "MUSIC",
+    "genres": [
+      "Slice of Life"
+    ],
+    "episodes": 1,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220855-1JzSQMuPBNYp.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220855-1JzSQMuPBNYp.jpg",
+      "color": "#fee450"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1796954400
         }
       ]
     },
