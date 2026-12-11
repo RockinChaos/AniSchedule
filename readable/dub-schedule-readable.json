@@ -277,10 +277,10 @@
     "title": "Chiikawa",
     "route": "chiikawa",
     "native": "ちいかわ",
-    "delayedFrom": "0001-01-01T22:00:00Z",
-    "delayedUntil": "0001-01-01T22:00:00Z",
-    "episodeDate": "2026-12-11T22:00:00Z",
-    "episodeNumber": 31,
+    "delayedFrom": "0001-01-01T17:00:00Z",
+    "delayedUntil": "0001-01-01T17:00:00Z",
+    "episodeDate": "2026-12-13T17:00:00Z",
+    "episodeNumber": 32,
     "lengthMin": 2,
     "mediaTypes": [
       {
@@ -315,8 +315,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 31,
-              "airingAt": "2026-12-11T22:00:00Z"
+              "episode": 32,
+              "airingAt": "2026-12-13T17:00:00Z"
             }
           ]
         }
