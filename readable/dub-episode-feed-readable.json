@@ -16,6 +16,17 @@
     "format": "TV",
     "duration": 23,
     "episode": {
+      "aired": 8,
+      "airedAt": "2026-12-11T16:00:00Z",
+      "addedAt": "2026-12-11T21:15:25Z"
+    }
+  },
+  {
+    "id": 205909,
+    "idMal": 63293,
+    "format": "TV",
+    "duration": 23,
+    "episode": {
       "aired": 7,
       "airedAt": "2026-12-11T16:00:00Z",
       "addedAt": "2026-12-11T16:00:17Z"
@@ -27,9 +38,9 @@
     "format": "TV",
     "duration": 24,
     "episode": {
-      "aired": 8,
+      "aired": 9,
       "airedAt": "2026-12-11T15:10:00Z",
-      "addedAt": "2026-12-11T15:00:14Z"
+      "addedAt": "2026-12-11T21:15:25Z"
     }
   },
   {
@@ -38,9 +49,9 @@
     "format": "TV",
     "duration": 24,
     "episode": {
-      "aired": 7,
+      "aired": 8,
       "airedAt": "2026-12-11T15:10:00Z",
-      "addedAt": "2026-12-04T15:15:24Z"
+      "addedAt": "2026-12-11T15:00:14Z"
     }
   },
   {
@@ -613,6 +624,17 @@
       "aired": 6,
       "airedAt": "2026-12-04T16:00:00Z",
       "addedAt": "2026-12-04T16:00:16Z"
+    }
+  },
+  {
+    "id": 195516,
+    "idMal": 61987,
+    "format": "TV",
+    "duration": 24,
+    "episode": {
+      "aired": 7,
+      "airedAt": "2026-12-04T15:00:00Z",
+      "addedAt": "2026-12-04T15:15:24Z"
     }
   },
   {
