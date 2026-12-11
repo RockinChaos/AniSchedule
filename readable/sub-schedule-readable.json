@@ -719,36 +719,6 @@
     }
   },
   {
-    "id": 146004,
-    "idMal": 51768,
-    "title": {
-      "romaji": "Girigiri Warukunai Watame",
-      "english": "Watame Did Borderline Nothing Wrong",
-      "native": "ギリギリわるくないわため"
-    },
-    "format": "ONA",
-    "genres": [
-      "Comedy",
-      "Slice of Life"
-    ],
-    "duration": 1,
-    "seasonYear": 2022,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx146004-hH08KAB1yHlN.png",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx146004-hH08KAB1yHlN.png",
-      "color": "#e4ae50"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 92,
-          "airingAt": 1796983200
-        }
-      ]
-    }
-  },
-  {
     "id": 152677,
     "idMal": 52480,
     "title": {
@@ -1041,10 +1011,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 144,
-          "airingAt": 1796983200
-        },
         {
           "episode": 145,
           "airingAt": 1797588000
