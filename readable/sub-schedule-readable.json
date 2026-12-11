@@ -10040,6 +10040,80 @@
     "unaired": true
   },
   {
+    "id": 217070,
+    "idMal": 65032,
+    "title": {
+      "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+      "native": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕"
+    },
+    "format": "TV",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217070-Muh7Kjw4RQsi.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217070-Muh7Kjw4RQsi.jpg",
+      "color": "#ae5de4"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799592300
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800197100
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800801900
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801406700
+        },
+        {
+          "episode": 5,
+          "airingAt": 1802011500
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802616300
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803221100
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803825900
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804430700
+        },
+        {
+          "episode": 10,
+          "airingAt": 1805035500
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805640300
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806245100
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 217282,
     "idMal": 65409,
     "title": {
@@ -11472,33 +11546,6 @@
         {
           "episode": 12,
           "airingAt": 1805979300
-        }
-      ]
-    },
-    "unaired": true
-  },
-  {
-    "id": 220855,
-    "title": {
-      "romaji": "Tirori Mix (2026)",
-      "native": "ティロリミックス (2026)"
-    },
-    "format": "MUSIC",
-    "genres": [
-      "Slice of Life"
-    ],
-    "episodes": 1,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220855-1JzSQMuPBNYp.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220855-1JzSQMuPBNYp.jpg",
-      "color": "#fee450"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 1,
-          "airingAt": 1796954400
         }
       ]
     },
