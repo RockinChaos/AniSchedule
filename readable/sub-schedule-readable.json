@@ -774,10 +774,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 435,
-          "airingAt": 1797127200
-        },
-        {
           "episode": 436,
           "airingAt": 1797732000
         },
@@ -872,6 +868,10 @@
         {
           "episode": 459,
           "airingAt": 1811642400
+        },
+        {
+          "episode": 460,
+          "airingAt": 1812247200
         }
       ]
     }
@@ -5763,10 +5763,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 5,
-          "airingAt": 1797127200
-        },
-        {
           "episode": 6,
           "airingAt": 1797732000
         },
@@ -8247,10 +8243,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 26,
-          "airingAt": 1797127200
-        },
-        {
           "episode": 27,
           "airingAt": 1797732000
         },
@@ -8345,6 +8337,10 @@
         {
           "episode": 50,
           "airingAt": 1811642400
+        },
+        {
+          "episode": 51,
+          "airingAt": 1812247200
         }
       ]
     }
@@ -9715,6 +9711,81 @@
         }
       ]
     }
+  },
+  {
+    "id": 216624,
+    "idMal": 64950,
+    "title": {
+      "romaji": "Shishite Ikiru SSS-kyuu Hunter",
+      "english": "SSS-Class Revival Hunter",
+      "native": "死して生きるSSS級ハンター"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216624-ZgSowlLTtu3G.png",
+      "color": "#e4bb43"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799250300
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799855100
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800459900
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801064700
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801669500
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802274300
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802879100
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803483900
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804088700
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804693500
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805298300
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805903100
+        }
+      ]
+    },
+    "unaired": true
   },
   {
     "id": 216858,
