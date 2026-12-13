@@ -1950,6 +1950,83 @@
     }
   },
   {
+    "id": 211877,
+    "idMal": 64131,
+    "title": {
+      "romaji": "Kanojo no Tomodachi",
+      "english": "My Girlfriend's Friend",
+      "native": "彼女の友達"
+    },
+    "format": "TV_SHORT",
+    "genres": [
+      "Drama",
+      "Ecchi",
+      "Romance"
+    ],
+    "episodes": 12,
+    "duration": 12,
+    "seasonYear": 2026,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211877-yWQ2r7XmWvG6.jpg",
+      "color": "#f1a15d"
+    },
+    "isAdult": false,
+    "unaired": true,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1797647400
+        },
+        {
+          "episode": 2,
+          "airingAt": 1798252200
+        },
+        {
+          "episode": 3,
+          "airingAt": 1798857000
+        },
+        {
+          "episode": 4,
+          "airingAt": 1799461800
+        },
+        {
+          "episode": 5,
+          "airingAt": 1800066600
+        },
+        {
+          "episode": 6,
+          "airingAt": 1800671400
+        },
+        {
+          "episode": 7,
+          "airingAt": 1801276200
+        },
+        {
+          "episode": 8,
+          "airingAt": 1801881000
+        },
+        {
+          "episode": 9,
+          "airingAt": 1802485800
+        },
+        {
+          "episode": 10,
+          "airingAt": 1803090600
+        },
+        {
+          "episode": 11,
+          "airingAt": 1803695400
+        },
+        {
+          "episode": 12,
+          "airingAt": 1804300200
+        }
+      ]
+    }
+  },
+  {
     "id": 212503,
     "idMal": 64254,
     "title": {

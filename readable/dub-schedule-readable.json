@@ -785,6 +785,62 @@
     "addedAt": "2026-11-12T04:00:00Z"
   },
   {
+    "title": "Kanojo no Tomodachi",
+    "route": "kanojo-no-tomodachi",
+    "romaji": "Kanojo no Tomodachi",
+    "english": "My Girlfriend's Friend",
+    "native": "彼女の友達",
+    "delayedFrom": "0001-01-01T02:30:00Z",
+    "delayedUntil": "0001-01-01T02:30:00Z",
+    "episodeDate": "2026-12-19T02:30:00Z",
+    "episodeNumber": 1,
+    "episodes": 12,
+    "lengthMin": 12,
+    "mediaTypes": [
+      {
+        "name": "TV Short",
+        "route": "tv-short"
+      }
+    ],
+    "unaired": true,
+    "media": {
+      "media": {
+        "id": 211877,
+        "idMal": 64131,
+        "title": {
+          "romaji": "Kanojo no Tomodachi",
+          "english": "My Girlfriend's Friend",
+          "native": "彼女の友達"
+        },
+        "format": "TV_SHORT",
+        "genres": [
+          "Drama",
+          "Ecchi",
+          "Romance"
+        ],
+        "episodes": 12,
+        "duration": 12,
+        "seasonYear": 2026,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211877-yWQ2r7XmWvG6.jpg",
+          "color": "#f1a15d"
+        },
+        "isAdult": false,
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2026-12-19T02:30:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2026-12-19T02:30:00Z"
+  },
+  {
     "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
     "route": "kikansha-no-mahou-wa-tokubetsu-desu-season-2",
     "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
