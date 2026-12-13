@@ -3220,10 +3220,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 11,
-          "airingAt": 1797148800
-        },
-        {
           "episode": 12,
           "airingAt": 1797753600
         },
@@ -8661,10 +8657,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 10,
-          "airingAt": 1797148800
-        },
-        {
           "episode": 11,
           "airingAt": 1797753600
         },
@@ -8697,10 +8689,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 10,
-          "airingAt": 1797150600
-        },
         {
           "episode": 11,
           "airingAt": 1797755400
@@ -11819,6 +11807,33 @@
         {
           "episode": 1,
           "airingAt": 1804777200
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
+    "id": 220974,
+    "title": {
+      "romaji": "Suieibu Kanojo wa Kashidashi-chuu.",
+      "native": "水泳部カノジョは貸出中"
+    },
+    "format": "OVA",
+    "genres": [
+      "Hentai"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220974-aFROTtp7Ip85.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220974-aFROTtp7Ip85.png",
+      "color": "#e45d93"
+    },
+    "isAdult": true,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1805986800
         }
       ]
     },
