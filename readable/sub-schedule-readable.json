@@ -4255,6 +4255,82 @@
     }
   },
   {
+    "id": 200578,
+    "idMal": 62808,
+    "title": {
+      "romaji": "Isshiki-san wa Koi wo Shiritai.",
+      "native": "一式さんは恋を知りたい。"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Ecchi",
+      "Mystery",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200578-F1U6GNXA0p3l.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx200578-F1U6GNXA0p3l.png",
+      "color": "#f1c950"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799325000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799929800
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800534600
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801139400
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801744200
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802349000
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802953800
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803558600
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804163400
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804768200
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805373000
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805977800
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 202079,
     "idMal": 62907,
     "title": {
@@ -9258,6 +9334,80 @@
         }
       ]
     }
+  },
+  {
+    "id": 214969,
+    "idMal": 64782,
+    "title": {
+      "romaji": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "native": "赤ずきん、旅の途中で死体と出会う。"
+    },
+    "format": "TV",
+    "genres": [
+      "Fantasy",
+      "Mystery"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214969-ODQE9OC4V2G6.jpg",
+      "color": "#932843"
+    },
+    "isAdult": false,
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/214969-2bnp3HW1jvL5.jpg",
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799676000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800280800
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800885600
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801490400
+        },
+        {
+          "episode": 5,
+          "airingAt": 1802095200
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802700000
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803304800
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803909600
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804514400
+        },
+        {
+          "episode": 10,
+          "airingAt": 1805119200
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805724000
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806328800
+        }
+      ]
+    },
+    "unaired": true
   },
   {
     "id": 214974,
