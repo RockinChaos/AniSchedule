@@ -1667,10 +1667,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 10,
-          "airingAt": 1797353100
-        },
-        {
           "episode": 11,
           "airingAt": 1797957900
         }
@@ -6574,40 +6570,6 @@
       ]
     },
     "unaired": true
-  },
-  {
-    "id": 207809,
-    "idMal": 63489,
-    "title": {
-      "romaji": "Sora wa Akai Kawa no Hotori",
-      "english": "Red River",
-      "native": "天は赤い河のほとり"
-    },
-    "format": "TV",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama",
-      "Fantasy",
-      "Romance"
-    ],
-    "episodes": 24,
-    "duration": 23,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207809-cpS7CAyjN7iP.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207809-cpS7CAyjN7iP.jpg",
-      "color": "#e4bb5d"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 24,
-          "airingAt": 1797352500
-        }
-      ]
-    }
   },
   {
     "id": 208025,
