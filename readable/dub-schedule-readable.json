@@ -274,6 +274,53 @@
     "addedAt": "2026-10-17T15:00:00Z"
   },
   {
+    "title": "Bless",
+    "route": "bless",
+    "native": "ブレス",
+    "delayedFrom": "0001-01-01T14:30:00Z",
+    "delayedUntil": "0001-01-01T14:30:00Z",
+    "episodeDate": "2027-01-08T14:30:00Z",
+    "episodeNumber": 1,
+    "mediaTypes": [
+      {
+        "name": "TV",
+        "route": "tv"
+      }
+    ],
+    "unaired": true,
+    "media": {
+      "media": {
+        "id": 208766,
+        "idMal": 63640,
+        "title": {
+          "romaji": "Bless",
+          "native": "ブレス"
+        },
+        "format": "TV",
+        "genres": [
+          "Slice of Life"
+        ],
+        "seasonYear": 2027,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208766-FIvJRb63ztBJ.jpg",
+          "color": "#28a186"
+        },
+        "isAdult": false,
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2027-01-08T14:30:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2027-01-08T14:30:00Z"
+  },
+  {
     "title": "Chiikawa",
     "route": "chiikawa",
     "native": "ちいかわ",
@@ -437,6 +484,55 @@
     },
     "verified": true,
     "addedAt": "2026-11-05T15:00:00Z"
+  },
+  {
+    "title": "Dengeki Daisy",
+    "route": "dengeki-daisy",
+    "native": "電撃デイジー",
+    "delayedFrom": "0001-01-01T14:30:00Z",
+    "delayedUntil": "0001-01-01T14:30:00Z",
+    "episodeDate": "2027-01-09T14:30:00Z",
+    "episodeNumber": 1,
+    "mediaTypes": [
+      {
+        "name": "TV",
+        "route": "tv"
+      }
+    ],
+    "unaired": true,
+    "media": {
+      "media": {
+        "id": 213052,
+        "idMal": 64374,
+        "title": {
+          "romaji": "Dengeki Daisy",
+          "native": "電撃デイジー"
+        },
+        "format": "TV",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance"
+        ],
+        "seasonYear": 2027,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213052-RzCXgG576ilW.jpg",
+          "color": "#fec950"
+        },
+        "isAdult": false,
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2027-01-09T14:30:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2027-01-09T14:30:00Z"
   },
   {
     "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
@@ -1332,6 +1428,58 @@
     "addedAt": "2026-10-03T15:00:00Z"
   },
   {
+    "title": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+    "route": "mashle-3rd-season",
+    "romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+    "english": "MASHLE: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+    "native": "マッシュル-MASHLE- 続編 三魔対争神覚者最終試験編",
+    "delayedFrom": "0001-01-01T15:00:00Z",
+    "delayedUntil": "0001-01-01T15:00:00Z",
+    "episodeDate": "2027-01-09T15:00:00Z",
+    "episodeNumber": 1,
+    "mediaTypes": [
+      {
+        "name": "TV",
+        "route": "tv"
+      }
+    ],
+    "unaired": true,
+    "media": {
+      "media": {
+        "id": 177704,
+        "idMal": 58934,
+        "title": {
+          "romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+          "english": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+          "native": "マッシュル-MASHLE- 三魔対争神覚者最終試験編"
+        },
+        "format": "TV",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy"
+        ],
+        "seasonYear": 2027,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-f2TBC7j9d7ug.png",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx177704-f2TBC7j9d7ug.png",
+          "color": "#e45d50"
+        },
+        "isAdult": false,
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2027-01-09T15:00:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2027-01-09T15:00:00Z"
+  },
+  {
     "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
     "route": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
     "romaji": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
@@ -1837,6 +1985,60 @@
     "addedAt": "2026-10-22T04:15:23Z"
   },
   {
+    "title": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+    "route": "shangri-la-frontier-kusoge-hunter-kamige-ni-idoman-to-su-3rd-season",
+    "romaji": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+    "english": "Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game 3rd Season",
+    "native": "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
+    "delayedFrom": "0001-01-01T08:00:00Z",
+    "delayedUntil": "0001-01-01T08:00:00Z",
+    "episodeDate": "2027-01-10T08:00:00Z",
+    "episodeNumber": 1,
+    "mediaTypes": [
+      {
+        "name": "TV",
+        "route": "tv"
+      }
+    ],
+    "unaired": true,
+    "media": {
+      "media": {
+        "id": 189323,
+        "idMal": 61338,
+        "title": {
+          "romaji": "Shangri-La Frontier 3rd Season",
+          "english": "Shangri-La Frontier Season 3",
+          "native": "シャングリラ・フロンティア 3rd season"
+        },
+        "format": "TV",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy",
+          "Sci-Fi"
+        ],
+        "seasonYear": 2027,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189323-gHXhqIOBUY8F.jpg",
+          "color": "#f1ae35"
+        },
+        "isAdult": false,
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2027-01-10T08:00:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2027-01-10T08:00:00Z"
+  },
+  {
     "title": "Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen",
     "route": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
     "romaji": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
@@ -1943,6 +2145,58 @@
     },
     "verified": true,
     "addedAt": "2026-10-25T14:30:00Z"
+  },
+  {
+    "title": "Sudachi no Maoujou",
+    "route": "sudachi-no-maoujou",
+    "romaji": "Sudachi no Maoujou",
+    "english": "The Fledgling Demon Lord's Starter Shop",
+    "native": "すだちの魔王城",
+    "delayedFrom": "0001-01-01T14:30:00Z",
+    "delayedUntil": "0001-01-01T14:30:00Z",
+    "episodeDate": "2027-01-04T14:30:00Z",
+    "episodeNumber": 1,
+    "mediaTypes": [
+      {
+        "name": "TV",
+        "route": "tv"
+      }
+    ],
+    "unaired": true,
+    "media": {
+      "media": {
+        "id": 213497,
+        "idMal": 64467,
+        "title": {
+          "romaji": "Sudachi no Maoujou",
+          "native": "すだちの魔王城"
+        },
+        "format": "TV",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy"
+        ],
+        "seasonYear": 2027,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213497-bi5uWSWWtGmH.jpg",
+          "color": "#50bbf1"
+        },
+        "isAdult": false,
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2027-01-04T14:30:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2027-01-04T14:30:00Z"
   },
   {
     "title": "Tank Chair",

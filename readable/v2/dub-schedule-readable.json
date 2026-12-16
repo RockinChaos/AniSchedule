@@ -447,6 +447,38 @@
     }
   },
   {
+    "id": 177704,
+    "idMal": 58934,
+    "title": {
+      "romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+      "english": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+      "native": "マッシュル-MASHLE- 三魔対争神覚者最終試験編"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-f2TBC7j9d7ug.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx177704-f2TBC7j9d7ug.png",
+      "color": "#e45d50"
+    },
+    "isAdult": false,
+    "duration": 25,
+    "unaired": true,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799506800
+        }
+      ]
+    }
+  },
+  {
     "id": 178083,
     "idMal": 59088,
     "title": {
@@ -784,6 +816,40 @@
         {
           "episode": 12,
           "airingAt": 1798358400
+        }
+      ]
+    }
+  },
+  {
+    "id": 189323,
+    "idMal": 61338,
+    "title": {
+      "romaji": "Shangri-La Frontier 3rd Season",
+      "english": "Shangri-La Frontier Season 3",
+      "native": "シャングリラ・フロンティア 3rd season"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189323-gHXhqIOBUY8F.jpg",
+      "color": "#f1ae35"
+    },
+    "isAdult": false,
+    "duration": 25,
+    "unaired": true,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799568000
         }
       ]
     }
@@ -1904,6 +1970,35 @@
     }
   },
   {
+    "id": 208766,
+    "idMal": 63640,
+    "title": {
+      "romaji": "Bless",
+      "native": "ブレス"
+    },
+    "format": "TV",
+    "genres": [
+      "Slice of Life"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208766-FIvJRb63ztBJ.jpg",
+      "color": "#28a186"
+    },
+    "isAdult": false,
+    "duration": 25,
+    "unaired": true,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799418600
+        }
+      ]
+    }
+  },
+  {
     "id": 209499,
     "idMal": 63751,
     "title": {
@@ -2195,6 +2290,69 @@
         {
           "episode": 20,
           "airingAt": 1803135600
+        }
+      ]
+    }
+  },
+  {
+    "id": 213052,
+    "idMal": 64374,
+    "title": {
+      "romaji": "Dengeki Daisy",
+      "native": "電撃デイジー"
+    },
+    "format": "TV",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213052-RzCXgG576ilW.jpg",
+      "color": "#fec950"
+    },
+    "isAdult": false,
+    "duration": 25,
+    "unaired": true,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799505000
+        }
+      ]
+    }
+  },
+  {
+    "id": 213497,
+    "idMal": 64467,
+    "title": {
+      "romaji": "Sudachi no Maoujou",
+      "native": "すだちの魔王城"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213497-bi5uWSWWtGmH.jpg",
+      "color": "#50bbf1"
+    },
+    "isAdult": false,
+    "duration": 25,
+    "unaired": true,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799073000
         }
       ]
     }
