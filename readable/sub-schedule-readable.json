@@ -1075,6 +1075,35 @@
     }
   },
   {
+    "id": 168102,
+    "title": {
+      "romaji": "Xing Men",
+      "english": "Star Gate",
+      "native": "星门"
+    },
+    "format": "ONA",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168102-wtI0o8nmm6bn.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx168102-wtI0o8nmm6bn.jpg",
+      "color": "#e4785d"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1798682400
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 169579,
     "idMal": 56732,
     "title": {
