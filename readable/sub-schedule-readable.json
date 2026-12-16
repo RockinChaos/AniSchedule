@@ -1477,10 +1477,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 11,
-          "airingAt": 1797426000
-        },
-        {
           "episode": 12,
           "airingAt": 1798030800
         }
@@ -2162,6 +2158,7 @@
     "idMal": 60549,
     "title": {
       "romaji": "ARCANADEA",
+      "english": "ARCANADEA",
       "native": "アルカナディア"
     },
     "format": "TV",
@@ -5331,6 +5328,7 @@
     "idMal": 63174,
     "title": {
       "romaji": "Jirai nan desu ka? Chihara-san",
+      "english": "Are You a Jirai Girl, Chihara-san?",
       "native": "地雷なんですか？地原さん"
     },
     "format": "TV",
@@ -7647,10 +7645,6 @@
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211778-ZbXEhqfFkj62.jpg",
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 11,
-          "airingAt": 1797426000
-        },
         {
           "episode": 12,
           "airingAt": 1798030800
@@ -10416,10 +10410,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 9,
-          "airingAt": 1797425640
-        },
         {
           "episode": 10,
           "airingAt": 1798030440
