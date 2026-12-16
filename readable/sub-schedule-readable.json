@@ -2316,6 +2316,36 @@
     }
   },
   {
+    "id": 186603,
+    "idMal": 60160,
+    "title": {
+      "romaji": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen Saishuushou",
+      "native": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 最終章"
+    },
+    "format": "MOVIE",
+    "genres": [
+      "Music",
+      "Slice of Life"
+    ],
+    "episodes": 1,
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186603-k8UXYXV2a5CU.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186603-k8UXYXV2a5CU.jpg",
+      "color": "#5da1e4"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1801753200
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 186741,
     "idMal": 61015,
     "title": {
