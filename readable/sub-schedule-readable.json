@@ -7486,6 +7486,37 @@
     "unaired": true
   },
   {
+    "id": 210309,
+    "idMal": 48832,
+    "title": {
+      "romaji": "CHERRY AND VIRGIN",
+      "native": "CHERRY AND VIRGIN"
+    },
+    "format": "MOVIE",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "episodes": 1,
+    "duration": 87,
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210309-Wpu4ENxifjA2.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx210309-Wpu4ENxifjA2.jpg"
+    },
+    "isAdult": false,
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/210309-dniMopiUzuSM.jpg",
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1805382000
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 211070,
     "idMal": 63970,
     "title": {
@@ -10612,10 +10643,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797499800
-        },
         {
           "episode": 13,
           "airingAt": 1798104600
