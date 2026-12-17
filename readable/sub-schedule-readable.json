@@ -2760,10 +2760,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 11,
-          "airingAt": 1797517800
-        },
-        {
           "episode": 12,
           "airingAt": 1798122600
         }
@@ -3616,6 +3612,7 @@
     "idMal": 62188,
     "title": {
       "romaji": "Kaketa Tsuki no Mercedes",
+      "english": "Mercedes and the Waning Moon",
       "native": "欠けた月のメルセデス"
     },
     "format": "TV",
