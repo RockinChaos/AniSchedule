@@ -542,15 +542,20 @@
   },
   {
     "id": 122510,
+    "idMal": 62740,
     "title": {
       "romaji": "Xue Zhong Han Dao Xíng",
+      "english": "Warriors Brisk in Snow",
       "native": "雪中悍刀行"
     },
     "format": "ONA",
     "genres": [
+      "Action",
+      "Adventure",
       "Fantasy"
     ],
     "episodes": 30,
+    "duration": 29,
     "seasonYear": 2027,
     "coverImage": {
       "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx122510-DJKXCRJcpxdF.jpg",
@@ -3746,9 +3751,9 @@
     ],
     "seasonYear": 2027,
     "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-EZYu0cg8NADa.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx197619-EZYu0cg8NADa.jpg",
-      "color": "#356be4"
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx197619-MS9mvIPyFC0j.png",
+      "color": "#e4ae5d"
     },
     "isAdult": false,
     "airingSchedule": {
@@ -7139,6 +7144,7 @@
       "Action",
       "Sci-Fi"
     ],
+    "episodes": 12,
     "duration": 25,
     "seasonYear": 2026,
     "coverImage": {
