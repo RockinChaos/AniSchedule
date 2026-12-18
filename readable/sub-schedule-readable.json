@@ -988,39 +988,6 @@
     }
   },
   {
-    "id": 158871,
-    "idMal": 53876,
-    "title": {
-      "romaji": "Pocket Monsters (2023)",
-      "english": "Pokémon Horizons: The Series",
-      "native": "ポケットモンスター (2023)"
-    },
-    "format": "TV",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "episodes": 162,
-    "duration": 24,
-    "seasonYear": 2023,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx158871-GBM9AMDfDRSu.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx158871-GBM9AMDfDRSu.jpg",
-      "color": "#e4bb28"
-    },
-    "isAdult": false,
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/158871-PtipBrtn93hB.jpg",
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 162,
-          "airingAt": 1797587700
-        }
-      ]
-    }
-  },
-  {
     "id": 160803,
     "idMal": 54344,
     "title": {
@@ -1077,10 +1044,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 145,
-          "airingAt": 1797588000
-        },
         {
           "episode": 146,
           "airingAt": 1798192800
