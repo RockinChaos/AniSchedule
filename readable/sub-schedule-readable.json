@@ -5091,10 +5091,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 37,
-          "airingAt": 1797717600
-        },
-        {
           "episode": 38,
           "airingAt": 1798322400
         },
@@ -7976,10 +7972,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 12,
-          "airingAt": 1797717600
-        },
-        {
           "episode": 13,
           "airingAt": 1798322400
         },
@@ -8074,6 +8066,10 @@
         {
           "episode": 36,
           "airingAt": 1812232800
+        },
+        {
+          "episode": 37,
+          "airingAt": 1812837600
         }
       ]
     }
@@ -10578,35 +10574,6 @@
         {
           "episode": 27,
           "airingAt": 1806444360
-        }
-      ]
-    }
-  },
-  {
-    "id": 218011,
-    "idMal": 64028,
-    "title": {
-      "romaji": "Tanuki to Kitsune (TV)",
-      "english": "Raccoon Dog & Fox",
-      "native": "タヌキとキツネ"
-    },
-    "format": "TV_SHORT",
-    "genres": [
-      "Comedy"
-    ],
-    "duration": 2,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218011-dPgr1MlfSuhH.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218011-dPgr1MlfSuhH.jpg",
-      "color": "#fed628"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797717600
         }
       ]
     }
