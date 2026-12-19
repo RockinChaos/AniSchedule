@@ -1228,41 +1228,6 @@
     "unaired": true
   },
   {
-    "id": 169581,
-    "idMal": 56733,
-    "title": {
-      "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
-      "english": "Magical Explorer",
-      "native": "マジカル★エクスプローラー　エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる"
-    },
-    "format": "ONA",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Ecchi",
-      "Fantasy",
-      "Romance"
-    ],
-    "episodes": 13,
-    "duration": 24,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169581-UlAviVH36Hxi.png",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx169581-UlAviVH36Hxi.png",
-      "color": "#f1a150"
-    },
-    "isAdult": false,
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169581-cdooqY7Jqy3x.jpg",
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 13,
-          "airingAt": 1797692400
-        }
-      ]
-    }
-  },
-  {
     "id": 171630,
     "idMal": 57557,
     "title": {
@@ -3848,10 +3813,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 11,
-          "airingAt": 1797690600
-        },
-        {
           "episode": 12,
           "airingAt": 1798295400
         }
@@ -5135,10 +5096,6 @@
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203473-KCGlCZL2ApjB.jpg",
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 11,
-          "airingAt": 1797691500
-        },
         {
           "episode": 12,
           "airingAt": 1798296300
@@ -7220,38 +7177,6 @@
         {
           "episode": 12,
           "airingAt": 1797944400
-        }
-      ]
-    }
-  },
-  {
-    "id": 209562,
-    "idMal": 63764,
-    "title": {
-      "romaji": "Vertex Force",
-      "english": "VERTEX FORCE",
-      "native": "バーテックスフォース"
-    },
-    "format": "TV",
-    "genres": [
-      "Action",
-      "Mecha"
-    ],
-    "episodes": 12,
-    "duration": 24,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209562-kQQbTKDuql9p.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209562-kQQbTKDuql9p.jpg",
-      "color": "#e4d650"
-    },
-    "isAdult": false,
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209562-dvyIvOOVgDNp.jpg",
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797690600
         }
       ]
     }
