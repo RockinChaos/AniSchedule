@@ -936,6 +936,7 @@
       "Action",
       "Fantasy"
     ],
+    "episodes": 13,
     "duration": 24,
     "seasonYear": 2026,
     "coverImage": {
@@ -947,10 +948,6 @@
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 10,
-          "airingAt": 1797692400
-        },
         {
           "episode": 11,
           "airingAt": 1798297200
@@ -1098,10 +1095,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 11,
-          "airingAt": 1797692400
-        },
         {
           "episode": 12,
           "airingAt": 1798297200
@@ -2039,11 +2032,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 11,
-          "airingAt": 1797692400,
-          "delayed": true
-        },
         {
           "episode": 12,
           "airingAt": 1798297200
