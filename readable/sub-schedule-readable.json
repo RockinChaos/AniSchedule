@@ -150,10 +150,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 1366,
-          "airingAt": 1797665400
-        },
-        {
           "episode": 1367,
           "airingAt": 1798270200
         },
@@ -248,6 +244,10 @@
         {
           "episode": 1390,
           "airingAt": 1812180600
+        },
+        {
+          "episode": 1391,
+          "airingAt": 1812785400
         }
       ]
     }
@@ -7331,31 +7331,6 @@
         {
           "episode": 12,
           "airingAt": 1797690600
-        }
-      ]
-    }
-  },
-  {
-    "id": 209709,
-    "idMal": 63901,
-    "title": {
-      "romaji": "Sirotan",
-      "native": "しろたん"
-    },
-    "format": "TV",
-    "genres": [],
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209709-Wz8BKL1fm5MC.png",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209709-Wz8BKL1fm5MC.png",
-      "color": "#5dbbe4"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797665340
         }
       ]
     }
