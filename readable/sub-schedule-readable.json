@@ -5407,6 +5407,7 @@
       "color": "#e4bb50"
     },
     "isAdult": false,
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204363-YTwNZV2oLac0.jpg",
     "airingSchedule": {
       "nodes": [
         {
@@ -9879,51 +9880,51 @@
       "nodes": [
         {
           "episode": 13,
-          "airingAt": 1798245000
-        },
-        {
-          "episode": 14,
-          "airingAt": 1798849800
-        },
-        {
-          "episode": 15,
           "airingAt": 1799454600
         },
         {
-          "episode": 16,
+          "episode": 14,
           "airingAt": 1800059400
         },
         {
-          "episode": 17,
+          "episode": 15,
           "airingAt": 1800664200
         },
         {
-          "episode": 18,
+          "episode": 16,
           "airingAt": 1801269000
         },
         {
-          "episode": 19,
+          "episode": 17,
           "airingAt": 1801873800
         },
         {
-          "episode": 20,
+          "episode": 18,
           "airingAt": 1802478600
         },
         {
-          "episode": 21,
+          "episode": 19,
           "airingAt": 1803083400
         },
         {
-          "episode": 22,
+          "episode": 20,
           "airingAt": 1803688200
         },
         {
-          "episode": 23,
+          "episode": 21,
           "airingAt": 1804293000
         },
         {
-          "episode": 24,
+          "episode": 22,
           "airingAt": 1804897800
+        },
+        {
+          "episode": 23,
+          "airingAt": 1805502600
+        },
+        {
+          "episode": 24,
+          "airingAt": 1806107400
         }
       ]
     }
