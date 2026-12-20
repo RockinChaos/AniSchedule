@@ -1,5 +1,71 @@
 [
   {
+    "id": 21,
+    "idMal": 21,
+    "title": {
+      "romaji": "ONE PIECE",
+      "english": "ONE PIECE",
+      "native": "ONE PIECE"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "duration": 24,
+    "seasonYear": 1999,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx21-ELSYx3yMPcKM.jpg",
+      "color": "#e49335"
+    },
+    "isAdult": false,
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21-wf37VakJmZqs.jpg",
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1181,
+          "airingAt": 1798985760
+        },
+        {
+          "episode": 1182,
+          "airingAt": 1799590560
+        },
+        {
+          "episode": 1183,
+          "airingAt": 1800195360
+        },
+        {
+          "episode": 1184,
+          "airingAt": 1800800160
+        },
+        {
+          "episode": 1185,
+          "airingAt": 1801404960
+        },
+        {
+          "episode": 1186,
+          "airingAt": 1802009760
+        },
+        {
+          "episode": 1187,
+          "airingAt": 1802614560
+        },
+        {
+          "episode": 1188,
+          "airingAt": 1803219360
+        },
+        {
+          "episode": 1189,
+          "airingAt": 1803824160
+        }
+      ]
+    }
+  },
+  {
     "id": 235,
     "idMal": 235,
     "title": {
@@ -4017,10 +4083,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 12,
-          "airingAt": 1797777900
-        },
-        {
           "episode": 13,
           "airingAt": 1798382700
         }
@@ -4158,39 +4220,6 @@
         {
           "episode": 12,
           "airingAt": 1797948000
-        }
-      ]
-    }
-  },
-  {
-    "id": 200455,
-    "idMal": 62753,
-    "title": {
-      "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-      "english": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
-      "native": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
-    },
-    "format": "TV",
-    "genres": [
-      "Comedy",
-      "Fantasy",
-      "Romance"
-    ],
-    "episodes": 12,
-    "duration": 24,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx200455-P3XStRQMJ7Di.png",
-      "color": "#e45d35"
-    },
-    "isAdult": false,
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200455-rlIXyuk0jHE3.jpg",
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797777000
         }
       ]
     }
@@ -5551,10 +5580,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 11,
-          "airingAt": 1797777000
-        },
-        {
           "episode": 12,
           "airingAt": 1798381800
         }
@@ -6107,10 +6132,6 @@
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 11,
-          "airingAt": 1797776100
-        },
         {
           "episode": 12,
           "airingAt": 1798380900
@@ -6784,163 +6805,6 @@
       ]
     },
     "unaired": true
-  },
-  {
-    "id": 209463,
-    "idMal": 63753,
-    "title": {
-      "romaji": "Kanata Kara",
-      "english": "From Far Away",
-      "native": "彼方から"
-    },
-    "format": "TV",
-    "genres": [
-      "Adventure",
-      "Fantasy",
-      "Romance"
-    ],
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209463-Yxk2q10RXgg8.jpg",
-      "color": "#5d6be4"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797778800
-        }
-      ]
-    }
-  },
-  {
-    "id": 209499,
-    "idMal": 63751,
-    "title": {
-      "romaji": "TANK CHAIR: Sensha Isu",
-      "english": "TANK CHAIR",
-      "native": "TANK CHAIR-戦車椅子-"
-    },
-    "format": "TV",
-    "genres": [
-      "Action",
-      "Sci-Fi"
-    ],
-    "episodes": 12,
-    "duration": 25,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209499-S0sWFrCpft85.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209499-S0sWFrCpft85.jpg",
-      "color": "#e4c95d"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797775200
-        },
-        {
-          "episode": 13,
-          "airingAt": 1798380000
-        },
-        {
-          "episode": 14,
-          "airingAt": 1798984800
-        },
-        {
-          "episode": 15,
-          "airingAt": 1799589600
-        },
-        {
-          "episode": 16,
-          "airingAt": 1800194400
-        },
-        {
-          "episode": 17,
-          "airingAt": 1800799200
-        },
-        {
-          "episode": 18,
-          "airingAt": 1801404000
-        },
-        {
-          "episode": 19,
-          "airingAt": 1802008800
-        },
-        {
-          "episode": 20,
-          "airingAt": 1802613600
-        },
-        {
-          "episode": 21,
-          "airingAt": 1803218400
-        },
-        {
-          "episode": 22,
-          "airingAt": 1803823200
-        },
-        {
-          "episode": 23,
-          "airingAt": 1804428000
-        },
-        {
-          "episode": 24,
-          "airingAt": 1805032800
-        },
-        {
-          "episode": 25,
-          "airingAt": 1805637600
-        },
-        {
-          "episode": 26,
-          "airingAt": 1806242400
-        },
-        {
-          "episode": 27,
-          "airingAt": 1806847200
-        },
-        {
-          "episode": 28,
-          "airingAt": 1807452000
-        },
-        {
-          "episode": 29,
-          "airingAt": 1808056800
-        },
-        {
-          "episode": 30,
-          "airingAt": 1808661600
-        },
-        {
-          "episode": 31,
-          "airingAt": 1809266400
-        },
-        {
-          "episode": 32,
-          "airingAt": 1809871200
-        },
-        {
-          "episode": 33,
-          "airingAt": 1810476000
-        },
-        {
-          "episode": 34,
-          "airingAt": 1811080800
-        },
-        {
-          "episode": 35,
-          "airingAt": 1811685600
-        },
-        {
-          "episode": 36,
-          "airingAt": 1812290400
-        }
-      ]
-    }
   },
   {
     "id": 209502,
@@ -8313,6 +8177,8 @@
       "Comedy",
       "Romance"
     ],
+    "episodes": 12,
+    "duration": 24,
     "seasonYear": 2026,
     "coverImage": {
       "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213657-ORNXVEBCjXaz.jpg",
