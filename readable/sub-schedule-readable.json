@@ -6515,40 +6515,6 @@
     "unaired": true
   },
   {
-    "id": 208025,
-    "idMal": 63509,
-    "title": {
-      "romaji": "Dark Summoner to Dekiteiru",
-      "english": "I'm Dating a Dark Summoner",
-      "native": "ダークサモナーとデキている"
-    },
-    "format": "TV_SHORT",
-    "genres": [
-      "Comedy",
-      "Ecchi",
-      "Fantasy",
-      "Romance"
-    ],
-    "episodes": 12,
-    "duration": 12,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208025-JKvqWNr8rz8l.jpg",
-      "color": "#fff1ae"
-    },
-    "isAdult": false,
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/208025-s7hcRQO7kwmH.jpg",
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797783600
-        }
-      ]
-    }
-  },
-  {
     "id": 208766,
     "idMal": 63640,
     "title": {
@@ -10124,38 +10090,6 @@
         {
           "episode": 27,
           "airingAt": 1806571800
-        }
-      ]
-    }
-  },
-  {
-    "id": 217782,
-    "idMal": 65167,
-    "title": {
-      "romaji": "Kanojo no Tomodachi Mini Anime Gekijou",
-      "english": "My Girlfriend's Friend Mini Anime",
-      "native": "彼女の友達 ミニアニメ劇場"
-    },
-    "format": "TV_SHORT",
-    "genres": [
-      "Drama",
-      "Ecchi",
-      "Romance"
-    ],
-    "episodes": 12,
-    "duration": 12,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217782-DV0vODQ68ZRk.png",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217782-DV0vODQ68ZRk.png",
-      "color": "#ff9335"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797783420
         }
       ]
     }
