@@ -8026,7 +8026,7 @@
       "english": "The Fledgling Demon Lord's Starter Shop",
       "native": "すだちの魔王城"
     },
-    "format": "TV",
+    "format": "ONA",
     "genres": [
       "Action",
       "Adventure",
@@ -8044,51 +8044,51 @@
       "nodes": [
         {
           "episode": 1,
-          "airingAt": 1799069400
+          "airingAt": 1798727400
         },
         {
           "episode": 2,
-          "airingAt": 1799674200
+          "airingAt": 1799332200
         },
         {
           "episode": 3,
-          "airingAt": 1800279000
+          "airingAt": 1799937000
         },
         {
           "episode": 4,
-          "airingAt": 1800883800
+          "airingAt": 1800541800
         },
         {
           "episode": 5,
-          "airingAt": 1801488600
+          "airingAt": 1801146600
         },
         {
           "episode": 6,
-          "airingAt": 1802093400
+          "airingAt": 1801751400
         },
         {
           "episode": 7,
-          "airingAt": 1802698200
+          "airingAt": 1802356200
         },
         {
           "episode": 8,
-          "airingAt": 1803303000
+          "airingAt": 1802961000
         },
         {
           "episode": 9,
-          "airingAt": 1803907800
+          "airingAt": 1803565800
         },
         {
           "episode": 10,
-          "airingAt": 1804512600
+          "airingAt": 1804170600
         },
         {
           "episode": 11,
-          "airingAt": 1805117400
+          "airingAt": 1804775400
         },
         {
           "episode": 12,
-          "airingAt": 1805722200
+          "airingAt": 1805380200
         }
       ]
     },
@@ -9839,6 +9839,7 @@
   },
   {
     "id": 217011,
+    "idMal": 65025,
     "title": {
       "romaji": "Neko to Ryuu 2nd Season",
       "english": "The Cat and the Dragon Season 2",
