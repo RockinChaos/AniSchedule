@@ -1021,6 +1021,42 @@
     }
   },
   {
+    "id": 197619,
+    "idMal": 62311,
+    "title": {
+      "romaji": "Kekkaishi no Ichirinka",
+      "english": "Bride of the Barrier Master",
+      "native": "結界師の一輪華"
+    },
+    "format": "TV",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx197619-MS9mvIPyFC0j.png",
+      "color": "#e4ae5d"
+    },
+    "isAdult": false,
+    "duration": 25,
+    "unaired": true,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799244000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799848800
+        }
+      ]
+    }
+  },
+  {
     "id": 199007,
     "idMal": 62524,
     "title": {

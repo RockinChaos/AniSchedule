@@ -770,6 +770,58 @@
     "addedAt": "2026-12-19T02:30:00Z"
   },
   {
+    "title": "Kekkaishi no Ichirinka",
+    "route": "kekkaishi-no-ichirinka",
+    "romaji": "Kekkaishi no Ichirinka",
+    "english": "Bride of the Barrier Master",
+    "native": "結界師の一輪華",
+    "delayedFrom": "0001-01-01T14:00:00Z",
+    "delayedUntil": "0001-01-01T14:00:00Z",
+    "episodeDate": "2027-01-06T14:00:00Z",
+    "episodeNumber": 1,
+    "mediaTypes": [
+      {
+        "name": "TV",
+        "route": "tv"
+      }
+    ],
+    "unaired": true,
+    "media": {
+      "media": {
+        "id": 197619,
+        "idMal": 62311,
+        "title": {
+          "romaji": "Kekkaishi no Ichirinka",
+          "english": "Bride of the Barrier Master",
+          "native": "結界師の一輪華"
+        },
+        "format": "TV",
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "seasonYear": 2027,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx197619-MS9mvIPyFC0j.png",
+          "color": "#e4ae5d"
+        },
+        "isAdult": false,
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2027-01-06T14:00:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2027-01-06T14:00:00Z"
+  },
+  {
     "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
     "route": "kikansha-no-mahou-wa-tokubetsu-desu-season-2",
     "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
