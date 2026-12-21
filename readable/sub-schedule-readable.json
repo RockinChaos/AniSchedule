@@ -753,10 +753,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 172,
-          "airingAt": 1797818400
-        },
-        {
           "episode": 173,
           "airingAt": 1798423200
         },
@@ -8836,10 +8832,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 23,
-          "airingAt": 1797818400
-        },
-        {
           "episode": 24,
           "airingAt": 1798124400
         }
@@ -9366,6 +9358,80 @@
         }
       ]
     }
+  },
+  {
+    "id": 216404,
+    "idMal": 64906,
+    "title": {
+      "romaji": "Aoharu Once More",
+      "native": "アオハル・ワンスモア"
+    },
+    "format": "TV",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216404-FnJwb9h3Bn0Y.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216404-FnJwb9h3Bn0Y.jpg",
+      "color": "#50a1e4"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799341200
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799946000
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800550800
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801155600
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801760400
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802365200
+        },
+        {
+          "episode": 7,
+          "airingAt": 1802970000
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803574800
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804179600
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804784400
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805389200
+        },
+        {
+          "episode": 12,
+          "airingAt": 1805994000
+        }
+      ]
+    },
+    "unaired": true
   },
   {
     "id": 216557,
