@@ -3460,6 +3460,82 @@
     }
   },
   {
+    "id": 196333,
+    "idMal": 62100,
+    "title": {
+      "romaji": "Hirayasumi",
+      "english": "Hirayasumi",
+      "native": "ひらやすみ"
+    },
+    "format": "TV",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Slice of Life"
+    ],
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx196333-HRmwgn8j8tvi.jpg",
+      "color": "#aed678"
+    },
+    "isAdult": false,
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196333-EmXZBmnr8clg.jpg",
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1799505900
+        },
+        {
+          "episode": 2,
+          "airingAt": 1800110700
+        },
+        {
+          "episode": 3,
+          "airingAt": 1800715500
+        },
+        {
+          "episode": 4,
+          "airingAt": 1801320300
+        },
+        {
+          "episode": 5,
+          "airingAt": 1801925100
+        },
+        {
+          "episode": 6,
+          "airingAt": 1802529900
+        },
+        {
+          "episode": 7,
+          "airingAt": 1803134700
+        },
+        {
+          "episode": 8,
+          "airingAt": 1803739500
+        },
+        {
+          "episode": 9,
+          "airingAt": 1804344300
+        },
+        {
+          "episode": 10,
+          "airingAt": 1804949100
+        },
+        {
+          "episode": 11,
+          "airingAt": 1805553900
+        },
+        {
+          "episode": 12,
+          "airingAt": 1806158700
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 197095,
     "idMal": 62188,
     "title": {
