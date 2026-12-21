@@ -7,8 +7,8 @@
     "native": "#ゾンビさがしてます",
     "delayedFrom": "2026-11-07T15:00:00Z",
     "delayedUntil": "2026-11-14T15:00:00Z",
-    "episodeDate": "2026-12-19T15:00:00Z",
-    "episodeNumber": 11,
+    "episodeDate": "2026-12-26T15:00:00Z",
+    "episodeNumber": 12,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -63,8 +63,8 @@
     "native": "アオアシ 第2期",
     "delayedFrom": "2026-11-29T09:00:00Z",
     "delayedUntil": "2026-12-06T09:00:00Z",
-    "episodeDate": "2026-12-20T09:00:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-27T09:00:00Z",
+    "episodeNumber": 10,
     "episodes": 24,
     "lengthMin": 24,
     "mediaTypes": [
@@ -118,8 +118,8 @@
     "native": "アオのハコ 第2期",
     "delayedFrom": "2026-11-01T08:00:00Z",
     "delayedUntil": "2026-11-08T08:00:00Z",
-    "episodeDate": "2026-12-20T08:00:00Z",
-    "episodeNumber": 11,
+    "episodeDate": "2026-12-27T08:00:00Z",
+    "episodeNumber": 12,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -174,8 +174,8 @@
     "native": "蒼き伝承 ウェルシュ＆シェダー",
     "delayedFrom": "0001-01-01T19:00:00Z",
     "delayedUntil": "0001-01-01T19:00:00Z",
-    "episodeDate": "2026-12-17T19:00:00Z",
-    "episodeNumber": 8,
+    "episodeDate": "2026-12-24T19:00:00Z",
+    "episodeNumber": 9,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -227,8 +227,8 @@
     "native": "ブラッククローバー 第2期",
     "delayedFrom": "0001-01-01T15:00:00Z",
     "delayedUntil": "0001-01-01T15:00:00Z",
-    "episodeDate": "2026-12-19T15:00:00Z",
-    "episodeNumber": 10,
+    "episodeDate": "2026-12-26T15:00:00Z",
+    "episodeNumber": 11,
     "episodes": 13,
     "lengthMin": 23,
     "mediaTypes": [
@@ -281,8 +281,8 @@
     "native": "ちいかわ",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-20T17:00:00Z",
-    "episodeNumber": 35,
+    "episodeDate": "2026-12-22T17:00:00Z",
+    "episodeNumber": 36,
     "lengthMin": 2,
     "mediaTypes": [
       {
@@ -318,7 +318,7 @@
           "nodes": [
             {
               "episode": 36,
-              "airingAt": "2026-12-27T17:00:00Z"
+              "airingAt": "2026-12-22T17:00:00Z"
             }
           ]
         }
@@ -394,8 +394,8 @@
     "native": "デモンズ・クレスト",
     "delayedFrom": "0001-01-01T12:00:00Z",
     "delayedUntil": "0001-01-01T12:00:00Z",
-    "episodeDate": "2026-12-18T12:00:00Z",
-    "episodeNumber": 8,
+    "episodeDate": "2026-12-25T12:00:00Z",
+    "episodeNumber": 9,
     "lengthMin": 23,
     "mediaTypes": [
       {
@@ -500,8 +500,8 @@
     "native": "ドラゴンボール超 ビルス",
     "delayedFrom": "0001-01-01T16:00:00Z",
     "delayedUntil": "0001-01-01T16:00:00Z",
-    "episodeDate": "2026-12-17T16:00:00Z",
-    "episodeNumber": 6,
+    "episodeDate": "2026-12-24T16:00:00Z",
+    "episodeNumber": 7,
     "lengthMin": 23,
     "mediaTypes": [
       {
@@ -548,62 +548,6 @@
     "addedAt": "2026-11-08T16:00:00Z"
   },
   {
-    "title": "FX Senshi Kurumi-chan",
-    "route": "fx-senshi-kurumi-chan",
-    "romaji": "FX Senshi Kurumi-chan",
-    "english": "FX Fighter Kurumi-chan",
-    "native": "FX戦士くるみちゃん",
-    "delayedFrom": "0001-01-01T12:30:00Z",
-    "delayedUntil": "0001-01-01T12:30:00Z",
-    "episodeDate": "2026-12-17T12:30:00Z",
-    "episodeNumber": 12,
-    "episodes": 12,
-    "lengthMin": 23,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 206401,
-        "idMal": 63337,
-        "title": {
-          "romaji": "FX Senshi Kurumi-chan",
-          "english": "FX Fighter Kurumi-chan",
-          "native": "FX戦士くるみちゃん"
-        },
-        "format": "TV",
-        "genres": [
-          "Drama",
-          "Slice of Life"
-        ],
-        "episodes": 12,
-        "duration": 24,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206401-8cAebkI0i8BA.png",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206401-8cAebkI0i8BA.png",
-          "color": "#f1d678"
-        },
-        "isAdult": false,
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206401-sKPZQks8FxNL.jpg",
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 12,
-              "airingAt": "2026-12-17T12:30:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-01T16:15:20Z"
-  },
-  {
     "title": "Hotaru no Yomeiri",
     "route": "hotaru-no-yomeiri",
     "romaji": "Hotaru no Yomeiri",
@@ -611,8 +555,8 @@
     "native": "ホタルの嫁入り",
     "delayedFrom": "2026-11-27T16:00:00Z",
     "delayedUntil": "2026-12-04T16:00:00Z",
-    "episodeDate": "2026-12-18T16:00:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-25T16:00:00Z",
+    "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -667,8 +611,8 @@
     "native": "冰剣の魔術師が世界を統べるII",
     "delayedFrom": "2026-12-03T17:00:00Z",
     "delayedUntil": "2026-12-10T17:00:00Z",
-    "episodeDate": "2026-12-17T17:00:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-24T17:00:00Z",
+    "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 24,
     "mediaTypes": [
@@ -723,8 +667,8 @@
     "native": "淫獄団地",
     "delayedFrom": "0001-01-01T04:00:00Z",
     "delayedUntil": "0001-01-01T04:00:00Z",
-    "episodeDate": "2026-12-17T04:00:00Z",
-    "episodeNumber": 6,
+    "episodeDate": "2026-12-24T04:00:00Z",
+    "episodeNumber": 7,
     "episodes": 12,
     "lengthMin": 3,
     "mediaTypes": [
@@ -777,8 +721,8 @@
     "native": "彼女の友達",
     "delayedFrom": "0001-01-01T02:30:00Z",
     "delayedUntil": "0001-01-01T02:30:00Z",
-    "episodeDate": "2026-12-19T02:30:00Z",
-    "episodeNumber": 1,
+    "episodeDate": "2026-12-26T02:30:00Z",
+    "episodeNumber": 2,
     "episodes": 12,
     "lengthMin": 12,
     "mediaTypes": [
@@ -833,8 +777,8 @@
     "native": "帰還者の魔法は特別です2期",
     "delayedFrom": "0001-01-01T17:15:00Z",
     "delayedUntil": "0001-01-01T17:15:00Z",
-    "episodeDate": "2026-12-16T17:15:00Z",
-    "episodeNumber": 11,
+    "episodeDate": "2026-12-23T17:15:00Z",
+    "episodeNumber": 12,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -890,8 +834,8 @@
     "native": "氷の城壁 第2期",
     "delayedFrom": "0001-01-01T15:30:00Z",
     "delayedUntil": "0001-01-01T15:30:00Z",
-    "episodeDate": "2026-12-17T15:30:00Z",
-    "episodeNumber": 12,
+    "episodeDate": "2026-12-24T15:30:00Z",
+    "episodeNumber": 13,
     "episodes": 13,
     "lengthMin": 23,
     "mediaTypes": [
@@ -948,8 +892,8 @@
     "native": "黒猫と魔女の教室",
     "delayedFrom": "0001-01-01T16:00:00Z",
     "delayedUntil": "0001-01-01T16:00:00Z",
-    "episodeDate": "2026-12-15T16:00:00Z",
-    "episodeNumber": 5,
+    "episodeDate": "2026-12-22T16:00:00Z",
+    "episodeNumber": 6,
     "episodes": 24,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1005,8 +949,8 @@
     "native": "薬屋のひとりごと 第3期",
     "delayedFrom": "2026-11-27T15:00:00Z",
     "delayedUntil": "2026-12-04T15:00:00Z",
-    "episodeDate": "2026-12-18T15:00:00Z",
-    "episodeNumber": 10,
+    "episodeDate": "2026-12-25T15:00:00Z",
+    "episodeNumber": 11,
     "episodes": 12,
     "lengthMin": 24,
     "mediaTypes": [
@@ -1061,8 +1005,8 @@
     "native": "恐怖コレクター",
     "delayedFrom": "0001-01-01T17:15:00Z",
     "delayedUntil": "0001-01-01T17:15:00Z",
-    "episodeDate": "2026-12-19T17:15:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-26T17:15:00Z",
+    "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 25,
     "mediaTypes": [
@@ -1117,8 +1061,8 @@
     "native": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-16T17:00:00Z",
-    "episodeNumber": 5,
+    "episodeDate": "2026-12-23T17:00:00Z",
+    "episodeNumber": 6,
     "episodes": 25,
     "lengthMin": 24,
     "mediaTypes": [
@@ -1171,8 +1115,8 @@
     "native": "魔法騎士レイアース (2026)",
     "delayedFrom": "2026-12-30T15:15:00Z",
     "delayedUntil": "2027-01-20T15:15:00Z",
-    "episodeDate": "2026-12-16T15:15:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-23T15:15:00Z",
+    "episodeNumber": 10,
     "lengthMin": 23,
     "mediaTypes": [
       {
@@ -1209,7 +1153,7 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 9,
+              "episode": 10,
               "airingAt": "2027-01-20T15:15:00Z"
             }
           ]
@@ -1220,63 +1164,65 @@
     "addedAt": "2026-10-22T04:15:23Z"
   },
   {
-    "title": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
-    "route": "magical-explorer",
-    "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
-    "english": "Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim",
-    "native": "マジカル★エクスプロ",
-    "delayedFrom": "2026-10-24T16:30:00Z",
-    "delayedUntil": "2026-10-31T16:30:00Z",
-    "episodeDate": "2026-12-19T16:30:00Z",
-    "episodeNumber": 13,
-    "episodes": 13,
-    "lengthMin": 23,
+    "title": "Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten",
+    "route": "mahou-shoujo-madoka-magica-walpurgis-no-kaiten",
+    "romaji": "Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten",
+    "english": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+    "native": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+    "delayedFrom": "0001-01-01T18:00:00Z",
+    "delayedUntil": "0001-01-01T18:00:00Z",
+    "episodeDate": "2027-01-16T18:00:00Z",
+    "episodeNumber": 1,
+    "episodes": 1,
+    "lengthMin": 120,
     "mediaTypes": [
       {
-        "name": "TV",
-        "route": "tv"
+        "name": "Movie",
+        "route": "movie"
       }
     ],
-    "unaired": false,
+    "unaired": true,
     "media": {
       "media": {
-        "id": 169581,
-        "idMal": 56733,
+        "id": 133007,
+        "idMal": 48820,
         "title": {
-          "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
-          "english": "Magical Explorer",
-          "native": "マジカル★エクスプローラー　エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる"
+          "romaji": "Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten",
+          "english": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+          "native": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉"
         },
-        "format": "ONA",
+        "format": "MOVIE",
         "genres": [
           "Action",
-          "Adventure",
-          "Ecchi",
+          "Drama",
           "Fantasy",
-          "Romance"
+          "Mahou Shoujo",
+          "Mystery",
+          "Psychological",
+          "Thriller"
         ],
-        "episodes": 13,
-        "duration": 24,
+        "episodes": 1,
+        "duration": 120,
         "seasonYear": 2026,
         "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169581-UlAviVH36Hxi.png",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx169581-UlAviVH36Hxi.png",
-          "color": "#f1a150"
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx133007-5gOUXDvzxy9S.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx133007-5gOUXDvzxy9S.jpg",
+          "color": "#e4935d"
         },
         "isAdult": false,
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169581-cdooqY7Jqy3x.jpg",
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/133007-NkSVqsR7CTgT.jpg",
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 13,
-              "airingAt": "2026-12-19T16:30:00Z"
+              "episode": 1,
+              "airingAt": "2027-01-16T18:00:00Z"
             }
           ]
         }
       }
     },
-    "verified": true,
-    "addedAt": "2026-10-03T17:15:19Z"
+    "verified": false,
+    "addedAt": "2027-01-16T18:00:00Z"
   },
   {
     "title": "Marronnier Oukoku no Shichinin no Kishi",
@@ -1286,8 +1232,8 @@
     "native": "マロニエ王国の七人の騎士",
     "delayedFrom": "2026-12-12T15:00:00Z",
     "delayedUntil": "2026-12-19T15:00:00Z",
-    "episodeDate": "2026-12-19T15:00:00Z",
-    "episodeNumber": 11,
+    "episodeDate": "2026-12-26T15:00:00Z",
+    "episodeNumber": 12,
     "episodes": 20,
     "lengthMin": 25,
     "mediaTypes": [
@@ -1342,8 +1288,8 @@
     "native": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
     "delayedFrom": "0001-01-01T14:00:00Z",
     "delayedUntil": "0001-01-01T14:00:00Z",
-    "episodeDate": "2026-12-20T14:00:00Z",
-    "episodeNumber": 12,
+    "episodeDate": "2026-12-27T14:00:00Z",
+    "episodeNumber": 13,
     "episodes": 13,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1399,8 +1345,8 @@
     "native": "ワンピース",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-15T17:00:00Z",
-    "episodeNumber": 1164,
+    "episodeDate": "2026-12-22T17:00:00Z",
+    "episodeNumber": 1165,
     "lengthMin": 24,
     "mediaTypes": [
       {
@@ -1453,10 +1399,9 @@
     "route": "psyren",
     "english": "PSYREN",
     "native": "PSYЯEN -サイレン-",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-14T14:30:00Z",
     "delayedUntil": "2026-12-21T14:30:00Z",
-    "episodeDate": "2026-12-14T14:30:00Z",
+    "episodeDate": "2026-12-21T14:30:00Z",
     "episodeNumber": 7,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1504,69 +1449,13 @@
     "addedAt": "2026-10-19T14:30:00Z"
   },
   {
-    "title": "Ranma ½ (2024) 3rd Season",
-    "route": "ranma-2024-3rd-season",
-    "romaji": "Ranma ½ (2024) 3rd Season",
-    "native": "らんま1/2 第3期",
-    "delayedFrom": "0001-01-01T17:00:00Z",
-    "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-19T17:00:00Z",
-    "episodeNumber": 12,
-    "episodes": 12,
-    "lengthMin": 23,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 209872,
-        "idMal": 63801,
-        "title": {
-          "romaji": "Ranma 1/2 (2024) 3rd Season",
-          "english": "Ranma1/2 (2024) Season 3",
-          "native": "らんま1/2 (2024) 第3期"
-        },
-        "format": "TV",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Romance"
-        ],
-        "episodes": 12,
-        "duration": 24,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209872-RBeVPqwejHFp.jpg",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209872-RBeVPqwejHFp.jpg",
-          "color": "#e4bb5d"
-        },
-        "isAdult": false,
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209872-Qczb4k9Mw0pq.jpg",
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 12,
-              "airingAt": "2026-12-19T17:00:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-03T16:25:00Z"
-  },
-  {
     "title": "Rilakkuma: Goyururi Yume no Tabi",
     "route": "rilakkuma",
     "native": "リラックマ ～ごゆるり夢の旅～",
     "delayedFrom": "2026-09-26T02:00:00Z",
     "delayedUntil": "2026-10-03T02:00:00Z",
-    "episodeDate": "2026-12-19T02:00:00Z",
-    "episodeNumber": 37,
+    "episodeDate": "2026-12-26T02:00:00Z",
+    "episodeNumber": 38,
     "lengthMin": 1,
     "mediaTypes": [
       {
@@ -1619,8 +1508,8 @@
     "native": "佐々木とピーちゃん 第２期",
     "delayedFrom": "2026-12-02T13:00:00Z",
     "delayedUntil": "2026-12-09T13:00:00Z",
-    "episodeDate": "2026-12-16T13:00:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-23T13:00:00Z",
+    "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 24,
     "mediaTypes": [
@@ -1676,8 +1565,8 @@
     "native": "さわらないで小手指くん",
     "delayedFrom": "0001-01-01T02:00:00Z",
     "delayedUntil": "0001-01-01T02:00:00Z",
-    "episodeDate": "2026-12-19T02:00:00Z",
-    "episodeNumber": 4,
+    "episodeDate": "2026-12-26T02:00:00Z",
+    "episodeNumber": 5,
     "episodes": 12,
     "lengthMin": 12,
     "mediaTypes": [
@@ -1734,8 +1623,8 @@
     "native": "生徒会にも穴はある！",
     "delayedFrom": "0001-01-01T18:00:00Z",
     "delayedUntil": "0001-01-01T18:00:00Z",
-    "episodeDate": "2026-12-19T18:00:00Z",
-    "episodeNumber": 8,
+    "episodeDate": "2026-12-26T18:00:00Z",
+    "episodeNumber": 9,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1791,8 +1680,8 @@
     "native": "世界最強の魔女、始めました",
     "delayedFrom": "2026-12-02T13:00:00Z",
     "delayedUntil": "2026-12-09T13:00:00Z",
-    "episodeDate": "2026-12-16T13:00:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-23T13:00:00Z",
+    "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1845,10 +1734,10 @@
     "romaji": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
     "english": "The Prince of Tennis II U-17 WORLD CUP: The Final Tryouts",
     "native": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
-    "delayedFrom": "2026-12-02T16:30:00Z",
-    "delayedUntil": "2026-12-09T16:30:00Z",
-    "episodeDate": "2026-12-16T16:30:00Z",
-    "episodeNumber": 10,
+    "delayedFrom": "2026-12-02T16:00:00Z",
+    "delayedUntil": "2026-12-09T16:00:00Z",
+    "episodeDate": "2026-12-23T16:00:00Z",
+    "episodeNumber": 11,
     "episodes": 13,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1886,7 +1775,7 @@
           "nodes": [
             {
               "episode": 11,
-              "airingAt": "2026-12-23T16:30:00Z"
+              "airingAt": "2026-12-23T16:00:00Z"
             }
           ]
         }
@@ -1903,8 +1792,8 @@
     "native": "信者ゼロの女神サマと始める異世界攻略",
     "delayedFrom": "2026-11-29T14:30:00Z",
     "delayedUntil": "2026-12-06T14:30:00Z",
-    "episodeDate": "2026-12-20T14:30:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-27T14:30:00Z",
+    "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1949,59 +1838,6 @@
     "addedAt": "2026-10-25T14:30:00Z"
   },
   {
-    "title": "Tank Chair",
-    "route": "tank-chair",
-    "native": "TANK CHAIR-戦車椅子-",
-    "delayedFrom": "0001-01-01T14:30:00Z",
-    "delayedUntil": "0001-01-01T14:30:00Z",
-    "episodeDate": "2026-12-20T14:30:00Z",
-    "episodeNumber": 12,
-    "episodes": 12,
-    "lengthMin": 24,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 209499,
-        "idMal": 63751,
-        "title": {
-          "romaji": "TANK CHAIR: Sensha Isu",
-          "english": "TANK CHAIR",
-          "native": "TANK CHAIR-戦車椅子-"
-        },
-        "format": "TV",
-        "genres": [
-          "Action",
-          "Sci-Fi"
-        ],
-        "episodes": 12,
-        "duration": 25,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209499-S0sWFrCpft85.jpg",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209499-S0sWFrCpft85.jpg",
-          "color": "#e4c95d"
-        },
-        "isAdult": false,
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 12,
-              "airingAt": "2026-12-20T14:30:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-04T18:45:21Z"
-  },
-  {
     "title": "Tantei wa Mou, Shindeiru. 2nd Season",
     "route": "tantei-wa-mou-shindeiru-season-2",
     "romaji": "Tantei wa Mou, Shindeiru. 2nd Season",
@@ -2009,8 +1845,8 @@
     "native": "探偵はもう、死んでいる。Season2",
     "delayedFrom": "2026-12-02T13:30:00Z",
     "delayedUntil": "2026-12-09T13:30:00Z",
-    "episodeDate": "2026-12-16T13:30:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-23T13:30:00Z",
+    "episodeNumber": 10,
     "episodes": 13,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2066,8 +1902,8 @@
     "native": "転生貴族、鑑定スキルで成り上がる 第3期",
     "delayedFrom": "0001-01-01T15:00:00Z",
     "delayedUntil": "0001-01-01T15:00:00Z",
-    "episodeDate": "2026-12-20T15:00:00Z",
-    "episodeNumber": 11,
+    "episodeDate": "2026-12-27T15:00:00Z",
+    "episodeNumber": 12,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2121,8 +1957,8 @@
     "native": "転生したら剣でした2",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-16T17:00:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-23T17:00:00Z",
+    "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2178,8 +2014,8 @@
     "native": "てつりょー！meet with 鉄道むすめ",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-16T17:00:00Z",
-    "episodeNumber": 1,
+    "episodeDate": "2026-12-23T17:00:00Z",
+    "episodeNumber": 2,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2232,8 +2068,8 @@
     "native": "東京リベンジャーズ 三天戦争編",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-18T17:00:00Z",
-    "episodeNumber": 12,
+    "episodeDate": "2026-12-25T17:00:00Z",
+    "episodeNumber": 13,
     "episodes": 13,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2289,8 +2125,8 @@
     "native": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
     "delayedFrom": "0001-01-01T15:30:00Z",
     "delayedUntil": "0001-01-01T15:30:00Z",
-    "episodeDate": "2026-12-15T15:30:00Z",
-    "episodeNumber": 11,
+    "episodeDate": "2026-12-22T15:30:00Z",
+    "episodeNumber": 12,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2347,8 +2183,8 @@
     "native": "追放された転生重騎士はゲーム知識で無双する",
     "delayedFrom": "2026-12-03T16:00:00Z",
     "delayedUntil": "2026-12-10T16:00:00Z",
-    "episodeDate": "2026-12-17T16:00:00Z",
-    "episodeNumber": 23,
+    "episodeDate": "2026-12-24T16:00:00Z",
+    "episodeNumber": 24,
     "episodes": 26,
     "lengthMin": 23,
     "mediaTypes": [
