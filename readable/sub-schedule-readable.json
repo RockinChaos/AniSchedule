@@ -5055,6 +5055,7 @@
       "Adventure",
       "Sci-Fi"
     ],
+    "episodes": 10,
     "duration": 24,
     "seasonYear": 2026,
     "coverImage": {
@@ -5069,14 +5070,6 @@
         {
           "episode": 10,
           "airingAt": 1798466400
-        },
-        {
-          "episode": 11,
-          "airingAt": 1799071200
-        },
-        {
-          "episode": 12,
-          "airingAt": 1799676000
         }
       ]
     }
@@ -7279,6 +7272,7 @@
       "Comedy",
       "Fantasy"
     ],
+    "episodes": 12,
     "duration": 24,
     "seasonYear": 2026,
     "coverImage": {
@@ -10321,6 +10315,87 @@
         {
           "episode": 27,
           "airingAt": 1806444360
+        }
+      ]
+    }
+  },
+  {
+    "id": 218011,
+    "idMal": 64028,
+    "title": {
+      "romaji": "Tanuki to Kitsune (TV)",
+      "english": "Raccoon Dog & Fox",
+      "native": "タヌキとキツネ"
+    },
+    "format": "TV_SHORT",
+    "genres": [
+      "Comedy"
+    ],
+    "duration": 2,
+    "seasonYear": 2026,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218011-dPgr1MlfSuhH.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218011-dPgr1MlfSuhH.jpg",
+      "color": "#fed628"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 13,
+          "airingAt": 1798322400
+        },
+        {
+          "episode": 14,
+          "airingAt": 1799532000
+        },
+        {
+          "episode": 15,
+          "airingAt": 1800136800
+        },
+        {
+          "episode": 16,
+          "airingAt": 1800741600
+        },
+        {
+          "episode": 17,
+          "airingAt": 1801346400
+        },
+        {
+          "episode": 18,
+          "airingAt": 1801951200
+        },
+        {
+          "episode": 19,
+          "airingAt": 1802556000
+        },
+        {
+          "episode": 20,
+          "airingAt": 1803160800
+        },
+        {
+          "episode": 21,
+          "airingAt": 1803765600
+        },
+        {
+          "episode": 22,
+          "airingAt": 1804370400
+        },
+        {
+          "episode": 23,
+          "airingAt": 1804975200
+        },
+        {
+          "episode": 24,
+          "airingAt": 1805580000
+        },
+        {
+          "episode": 25,
+          "airingAt": 1806184800
+        },
+        {
+          "episode": 26,
+          "airingAt": 1806789600
         }
       ]
     }
