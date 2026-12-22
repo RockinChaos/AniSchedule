@@ -2654,6 +2654,7 @@
       "Action",
       "Fantasy"
     ],
+    "episodes": 12,
     "duration": 24,
     "seasonYear": 2026,
     "coverImage": {
@@ -10139,10 +10140,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 20,
-          "airingAt": 1797977160
-        },
         {
           "episode": 21,
           "airingAt": 1799186760
