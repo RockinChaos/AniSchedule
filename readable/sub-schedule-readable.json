@@ -2700,10 +2700,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 11,
-          "airingAt": 1797948000
-        },
-        {
           "episode": 12,
           "airingAt": 1798552800
         }
@@ -3718,37 +3714,6 @@
     }
   },
   {
-    "id": 198727,
-    "idMal": 62484,
-    "title": {
-      "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
-      "english": "Chitose Is in the Ramune Bottle 2nd Cour",
-      "native": "千歳くんはラムネ瓶のなか 2クール"
-    },
-    "format": "TV",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "episodes": 11,
-    "duration": 24,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx198727-BL0JTpg0G8tq.jpg",
-      "color": "#bbe4f1"
-    },
-    "isAdult": false,
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 11,
-          "airingAt": 1797948000
-        }
-      ]
-    }
-  },
-  {
     "id": 198728,
     "idMal": 62483,
     "title": {
@@ -4261,37 +4226,6 @@
         {
           "episode": 12,
           "airingAt": 1798124400
-        }
-      ]
-    }
-  },
-  {
-    "id": 200294,
-    "idMal": 62696,
-    "title": {
-      "romaji": "Choujun! Choujou Senpai",
-      "english": "Super Psychic Policeman Chojo",
-      "native": "超巡！超条先輩"
-    },
-    "format": "TV",
-    "genres": [
-      "Comedy",
-      "Slice of Life"
-    ],
-    "episodes": 12,
-    "duration": 24,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200294-E6KIgkFaJOfG.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx200294-E6KIgkFaJOfG.jpg"
-    },
-    "isAdult": false,
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200294-PPEwId1xfGNO.jpg",
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1797948000
         }
       ]
     }
