@@ -4295,6 +4295,61 @@
     "unaired": true
   },
   {
+    "id": 202282,
+    "idMal": 60348,
+    "title": {
+      "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
+      "english": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "native": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」"
+    },
+    "format": "ONA",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "episodes": 8,
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202282-gGj9USPkRIJ6.jpg",
+      "color": "#f1c95d"
+    },
+    "isAdult": false,
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202282-LY333a7emvcx.jpg",
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 2,
+          "airingAt": 1798556400
+        },
+        {
+          "episode": 3,
+          "airingAt": 1799161200
+        },
+        {
+          "episode": 4,
+          "airingAt": 1799766000
+        },
+        {
+          "episode": 5,
+          "airingAt": 1800370800
+        },
+        {
+          "episode": 6,
+          "airingAt": 1800975600
+        },
+        {
+          "episode": 7,
+          "airingAt": 1801580400
+        },
+        {
+          "episode": 8,
+          "airingAt": 1802185200
+        }
+      ]
+    }
+  },
+  {
     "id": 202503,
     "idMal": 62978,
     "title": {
