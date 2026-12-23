@@ -216,13 +216,8 @@
     },
     "isAdult": false,
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/155645-Wl60JjmslUrL.jpg",
-    "unaired": true,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 1,
-          "airingAt": 1798045200
-        },
         {
           "episode": 2,
           "airingAt": 1798650000
@@ -340,10 +335,6 @@
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159042-X0mqyaUFBkms.jpg",
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 10,
-          "airingAt": 1798045200
-        },
         {
           "episode": 11,
           "airingAt": 1798650000
@@ -1127,10 +1118,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 2,
-          "airingAt": 1798045200
-        },
-        {
           "episode": 3,
           "airingAt": 1798650000
         },
@@ -1551,10 +1538,6 @@
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206949-c5hfhixdgvy5.jpg",
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 6,
-          "airingAt": 1798045200
-        },
         {
           "episode": 7,
           "airingAt": 1798650000

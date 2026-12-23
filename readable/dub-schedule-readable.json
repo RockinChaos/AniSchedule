@@ -1152,8 +1152,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 6,
-              "airingAt": "2026-12-23T17:00:00Z"
+              "episode": 7,
+              "airingAt": "2026-12-30T17:00:00Z"
             }
           ]
         }
@@ -2052,8 +2052,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 10,
-              "airingAt": "2026-12-23T17:00:00Z"
+              "episode": 11,
+              "airingAt": "2026-12-30T17:00:00Z"
             }
           ]
         }
@@ -2106,8 +2106,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 2,
-              "airingAt": "2026-12-23T17:00:00Z"
+              "episode": 3,
+              "airingAt": "2026-12-30T17:00:00Z"
             }
           ]
         }
@@ -2302,7 +2302,7 @@
         "route": "tv"
       }
     ],
-    "unaired": true,
+    "unaired": false,
     "media": {
       "media": {
         "id": 155645,
@@ -2332,8 +2332,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 1,
-              "airingAt": "2026-12-23T17:00:00Z"
+              "episode": 2,
+              "airingAt": "2026-12-30T17:00:00Z"
             }
           ]
         }
