@@ -1211,13 +1211,8 @@
     "isAdult": false,
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202282-LY333a7emvcx.jpg",
     "duration": 25,
-    "unaired": true,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 1,
-          "airingAt": 1798012800
-        },
         {
           "episode": 2,
           "airingAt": 1798617600
