@@ -5437,6 +5437,35 @@
     "unaired": true
   },
   {
+    "id": 205289,
+    "idMal": 63221,
+    "title": {
+      "romaji": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
+      "native": "ノーマン・ザ・スノーマン ~こどもたちのひとつ星~"
+    },
+    "format": "MOVIE",
+    "genres": [
+      "Fantasy"
+    ],
+    "episodes": 1,
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205289-jGEo3EiniWyB.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205289-jGEo3EiniWyB.jpg",
+      "color": "#f1d65d"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 1,
+          "airingAt": 1798729200
+        }
+      ]
+    },
+    "unaired": true
+  },
+  {
     "id": 205430,
     "idMal": 63256,
     "title": {
@@ -10469,7 +10498,7 @@
       "romaji": "Pero Pero★Sparkles",
       "native": "ペロペロ★スパ～クルズ"
     },
-    "format": "TV",
+    "format": "TV_SHORT",
     "genres": [
       "Comedy",
       "Sci-Fi"
