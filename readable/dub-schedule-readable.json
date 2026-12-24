@@ -549,6 +549,73 @@
     "addedAt": "2026-11-08T16:00:00Z"
   },
   {
+    "title": "GROTESQQQUE",
+    "route": "grotesqqque",
+    "native": "GROTESQQQUE-グロテスク-",
+    "delayedFrom": "0001-01-01T15:00:00Z",
+    "delayedUntil": "0001-01-01T15:00:00Z",
+    "episodeDate": "2026-12-24T15:00:00Z",
+    "episodeNumber": 3,
+    "subtractedEpisodeNumber": 1,
+    "episodes": 3,
+    "lengthMin": 34,
+    "mediaTypes": [
+      {
+        "name": "Movie",
+        "route": "movie"
+      }
+    ],
+    "unaired": false,
+    "media": {
+      "media": {
+        "id": 178972,
+        "idMal": 59217,
+        "title": {
+          "romaji": "GROTESQQQUE",
+          "english": "GROTESQQQUE",
+          "native": "GROTESQQQUE-グロテスク-"
+        },
+        "format": "MOVIE",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Sci-Fi",
+          "Slice of Life",
+          "Supernatural"
+        ],
+        "episodes": 3,
+        "duration": 35,
+        "seasonYear": 2026,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178972-THp4trZ9uR9b.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178972-THp4trZ9uR9b.jpg",
+          "color": "#f1e40d"
+        },
+        "isAdult": false,
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178972-ep3xPXU4ND07.jpg",
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2026-12-24T15:00:00Z"
+            },
+            {
+              "episode": 2,
+              "airingAt": "2026-12-24T15:00:00Z"
+            },
+            {
+              "episode": 3,
+              "airingAt": "2026-12-24T15:00:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2026-12-24T15:45:27Z"
+  },
+  {
     "title": "Hotaru no Yomeiri",
     "route": "hotaru-no-yomeiri",
     "romaji": "Hotaru no Yomeiri",
