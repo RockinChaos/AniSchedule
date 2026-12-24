@@ -493,12 +493,17 @@
     "airingSchedule": {
       "nodes": [
         {
+          "episode": 24,
+          "airingAt": 1798732800,
+          "delayed": true
+        },
+        {
           "episode": 25,
-          "airingAt": 1798732800
+          "airingAt": 1799337600
         },
         {
           "episode": 26,
-          "airingAt": 1799337600
+          "airingAt": 1799942400
         }
       ]
     }
@@ -1814,12 +1819,17 @@
     "airingSchedule": {
       "nodes": [
         {
+          "episode": 10,
+          "airingAt": 1798736400,
+          "delayed": true
+        },
+        {
           "episode": 11,
-          "airingAt": 1798736400
+          "airingAt": 1799341200
         },
         {
           "episode": 12,
-          "airingAt": 1799341200
+          "airingAt": 1799946000
         }
       ]
     }
