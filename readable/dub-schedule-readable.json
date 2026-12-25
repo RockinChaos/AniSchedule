@@ -623,8 +623,9 @@
     "romaji": "Hotaru no Yomeiri",
     "english": "Firefly Wedding",
     "native": "ホタルの嫁入り",
-    "delayedFrom": "2026-11-27T16:00:00Z",
-    "delayedUntil": "2026-12-04T16:00:00Z",
+    "delayedText": "Delayed",
+    "delayedFrom": "2026-12-25T16:00:00Z",
+    "delayedUntil": "2027-01-01T16:00:00Z",
     "episodeDate": "2026-12-25T16:00:00Z",
     "episodeNumber": 10,
     "episodes": 12,
@@ -663,7 +664,7 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 11,
+              "episode": 10,
               "airingAt": "2027-01-01T16:00:00Z"
             }
           ]
@@ -1070,8 +1071,9 @@
     "romaji": "Kusuriya no Hitorigoto 3rd Season",
     "english": "The Apothecary Diaries 3rd Season",
     "native": "薬屋のひとりごと 第3期",
-    "delayedFrom": "2026-11-27T15:00:00Z",
-    "delayedUntil": "2026-12-04T15:00:00Z",
+    "delayedText": "Delayed",
+    "delayedFrom": "2026-12-25T15:00:00Z",
+    "delayedUntil": "2027-01-01T15:00:00Z",
     "episodeDate": "2026-12-25T15:00:00Z",
     "episodeNumber": 11,
     "episodes": 12,
@@ -1110,7 +1112,7 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 12,
+              "episode": 11,
               "airingAt": "2027-01-01T15:00:00Z"
             }
           ]
