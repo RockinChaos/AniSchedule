@@ -814,10 +814,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 11,
-          "airingAt": 1798297200
-        },
-        {
           "episode": 12,
           "airingAt": 1798902000
         },
@@ -966,41 +962,6 @@
     }
   },
   {
-    "id": 199007,
-    "idMal": 62524,
-    "title": {
-      "romaji": "#Zombie Sagashitemasu",
-      "english": "#I'm Looking For a Zombie",
-      "native": "#ゾンビさがしてます"
-    },
-    "format": "TV",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Horror",
-      "Mystery",
-      "Supernatural"
-    ],
-    "episodes": 12,
-    "duration": 23,
-    "seasonYear": 2026,
-    "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199007-8R1HsnflnHJE.jpg",
-      "color": "#5078e4"
-    },
-    "isAdult": false,
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199007-seU9pV28B6HZ.jpg",
-    "airingSchedule": {
-      "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1798297200
-        }
-      ]
-    }
-  },
-  {
     "id": 199068,
     "idMal": 62534,
     "title": {
@@ -1054,6 +1015,7 @@
       "Slice of Life"
     ],
     "episodes": 12,
+    "duration": 24,
     "seasonYear": 2026,
     "coverImage": {
       "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
@@ -1062,7 +1024,6 @@
     },
     "isAdult": false,
     "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199594-iw8KRAiBp3sO.jpg",
-    "duration": 23,
     "airingSchedule": {
       "nodes": [
         {
@@ -1810,10 +1771,6 @@
     "isAdult": false,
     "airingSchedule": {
       "nodes": [
-        {
-          "episode": 12,
-          "airingAt": 1798297200
-        },
         {
           "episode": 13,
           "airingAt": 1798902000

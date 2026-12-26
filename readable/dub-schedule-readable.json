@@ -266,8 +266,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 11,
-              "airingAt": "2026-12-26T15:00:00Z"
+              "episode": 12,
+              "airingAt": "2027-01-02T15:00:00Z"
             }
           ]
         }
@@ -1396,8 +1396,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 12,
-              "airingAt": "2026-12-26T15:00:00Z"
+              "episode": 13,
+              "airingAt": "2027-01-02T15:00:00Z"
             }
           ]
         }
@@ -2174,6 +2174,7 @@
           "Slice of Life"
         ],
         "episodes": 12,
+        "duration": 24,
         "seasonYear": 2026,
         "coverImage": {
           "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
