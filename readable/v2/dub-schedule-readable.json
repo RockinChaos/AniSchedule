@@ -532,7 +532,8 @@
       "nodes": [
         {
           "episode": 12,
-          "airingAt": 1798988400
+          "airingAt": 1798988400,
+          "delayed": true
         }
       ]
     }
@@ -1198,7 +1199,8 @@
       "nodes": [
         {
           "episode": 10,
-          "airingAt": 1798986600
+          "airingAt": 1798986600,
+          "delayed": true
         },
         {
           "episode": 11,
