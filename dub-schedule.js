@@ -9,7 +9,10 @@ const dubSchedulePath = './raw/v2/dub-schedule.json'
 // Temporary: frozen API weeks still contain these incorrect dub episodes.
 const currentWeekOnlyDubEpisodes = [
     { route: 'beyblade-x', id: 165159, episode: 101 },
-    { route: 'yu-gi-oh-go-rush', id: 142842, episode: 68 }
+    { route: 'yu-gi-oh-go-rush', id: 142842, episode: 68 },
+    { route: 'ao-ashi-2nd-season', id: 191788, episode: 10 },
+    { route: 'ao-ashi-2nd-season', id: 191788, episode: 9 },
+    { route: 'ao-ashi-2nd-season', id: 191788, episode: 8 }
 ]
 
 // query animeschedule for the proper timetables //
