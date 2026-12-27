@@ -1358,10 +1358,11 @@
     "romaji": "Marronnier Oukoku no Shichinin no Kishi",
     "english": "The Seven Knights of the Marronnier Kingdom",
     "native": "マロニエ王国の七人の騎士",
-    "delayedFrom": "2026-12-12T15:00:00Z",
-    "delayedUntil": "2026-12-19T15:00:00Z",
-    "episodeDate": "2026-12-26T15:00:00Z",
-    "episodeNumber": 12,
+    "delayedText": "Delayed",
+    "delayedFrom": "2027-01-02T15:00:00Z",
+    "delayedUntil": "2027-01-09T15:00:00Z",
+    "episodeDate": "2027-01-02T15:00:00Z",
+    "episodeNumber": 13,
     "episodes": 20,
     "lengthMin": 25,
     "mediaTypes": [
@@ -1399,7 +1400,7 @@
           "nodes": [
             {
               "episode": 13,
-              "airingAt": "2027-01-02T15:00:00Z"
+              "airingAt": "2027-01-09T15:00:00Z"
             }
           ]
         }
