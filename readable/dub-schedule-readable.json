@@ -1942,5 +1942,106 @@
     },
     "verified": false,
     "addedAt": "2026-12-23T17:00:00Z"
+  },
+  {
+    "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+    "route": "yozakura-san-chi-no-daisakusen-2nd-season-part-2",
+    "romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+    "english": "Mission: Yozakura Family 2nd Season Part 2",
+    "native": "夜桜さんちの大作戦 第2期2クール",
+    "delayedFrom": "0001-01-01T08:00:00Z",
+    "delayedUntil": "0001-01-01T08:00:00Z",
+    "episodeDate": "2027-01-22T08:00:00Z",
+    "episodeNumber": 12,
+    "subtractedEpisodeNumber": 1,
+    "episodes": 12,
+    "lengthMin": 24,
+    "mediaTypes": [
+      {
+        "name": "TV",
+        "route": "tv"
+      }
+    ],
+    "unaired": true,
+    "media": {
+      "media": {
+        "id": 213657,
+        "idMal": 64503,
+        "title": {
+          "romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+          "english": "Mission: Yozakura Family Season 2 Part 2",
+          "native": "夜桜さんちの大作戦 第2期 第2クール"
+        },
+        "format": "TV",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Romance"
+        ],
+        "episodes": 12,
+        "duration": 24,
+        "seasonYear": 2026,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213657-ORNXVEBCjXaz.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213657-ORNXVEBCjXaz.jpg",
+          "color": "#5dbbe4"
+        },
+        "isAdult": false,
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 1,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 2,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 3,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 4,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 5,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 6,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 7,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 8,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 9,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 10,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 11,
+              "airingAt": "2027-01-22T08:00:00Z"
+            },
+            {
+              "episode": 12,
+              "airingAt": "2027-01-22T08:00:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2027-01-22T08:00:00Z"
   }
 ]
