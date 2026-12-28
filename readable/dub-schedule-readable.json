@@ -1,71 +1,11 @@
 [
   {
-    "title": "#Zombie Sagashitemasu",
-    "route": "zombie-sagashitemasu",
-    "romaji": "#Zombie Sagashitemasu",
-    "english": "#‌‌​I'm Looking For a Zombie",
-    "native": "#ゾンビさがしてます",
-    "delayedFrom": "2026-11-07T15:00:00Z",
-    "delayedUntil": "2026-11-14T15:00:00Z",
-    "episodeDate": "2026-12-26T15:00:00Z",
-    "episodeNumber": 12,
-    "episodes": 12,
-    "lengthMin": 23,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 199007,
-        "idMal": 62524,
-        "title": {
-          "romaji": "#Zombie Sagashitemasu",
-          "english": "#I'm Looking For a Zombie",
-          "native": "#ゾンビさがしてます"
-        },
-        "format": "TV",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Horror",
-          "Mystery",
-          "Supernatural"
-        ],
-        "episodes": 12,
-        "duration": 23,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199007-8R1HsnflnHJE.jpg",
-          "color": "#5078e4"
-        },
-        "isAdult": false,
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199007-seU9pV28B6HZ.jpg",
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 12,
-              "airingAt": "2026-12-26T15:00:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-03T15:30:00Z"
-  },
-  {
     "title": "Ao Ashi 2nd Season",
     "route": "ao-ashi-2nd-season",
     "native": "アオアシ 第2期",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-27T09:00:00Z",
     "delayedUntil": "2027-01-03T09:00:00Z",
-    "episodeDate": "2026-12-27T09:00:00Z",
+    "episodeDate": "2027-01-03T09:00:00Z",
     "episodeNumber": 11,
     "episodes": 12,
     "lengthMin": 24,
@@ -113,71 +53,14 @@
     "addedAt": "2026-10-18T09:00:00Z"
   },
   {
-    "title": "Ao no Hako 2nd Season",
-    "route": "ao-no-hako-2nd-season",
-    "romaji": "Ao no Hako 2nd Season",
-    "english": "Blue Box 2nd Season",
-    "native": "アオのハコ 第2期",
-    "delayedFrom": "2026-11-01T08:00:00Z",
-    "delayedUntil": "2026-11-08T08:00:00Z",
-    "episodeDate": "2026-12-27T08:00:00Z",
-    "episodeNumber": 12,
-    "episodes": 12,
-    "lengthMin": 23,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 189123,
-        "idMal": 61323,
-        "title": {
-          "romaji": "Ao no Hako Season 2",
-          "english": "Blue Box Season 2",
-          "native": "アオのハコ Season２"
-        },
-        "format": "TV",
-        "genres": [
-          "Romance",
-          "Slice of Life",
-          "Sports"
-        ],
-        "episodes": 12,
-        "duration": 24,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189123-0secXELIhkIW.jpg",
-          "color": "#e4ae50"
-        },
-        "isAdult": false,
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-TSz1rlMLc0yX.jpg",
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 12,
-              "airingAt": "2026-12-27T08:00:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-04T08:15:20Z"
-  },
-  {
     "title": "Aoki Denshou Welsh & Shedar",
     "route": "aoki-denshou-welsh-and-shedar",
     "english": "Welsh & Shedar",
     "native": "蒼き伝承 ウェルシュ＆シェダー",
     "delayedFrom": "0001-01-01T19:00:00Z",
     "delayedUntil": "0001-01-01T19:00:00Z",
-    "episodeDate": "2026-12-24T19:00:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2026-12-31T19:00:00Z",
+    "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -227,10 +110,9 @@
     "title": "Black Clover 2nd Season",
     "route": "black-clover-2nd-season",
     "native": "ブラッククローバー 第2期",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-26T15:00:00Z",
     "delayedUntil": "2027-01-02T15:00:00Z",
-    "episodeDate": "2026-12-26T15:00:00Z",
+    "episodeDate": "2027-01-02T15:00:00Z",
     "episodeNumber": 11,
     "episodes": 13,
     "lengthMin": 23,
@@ -284,8 +166,8 @@
     "native": "ちいかわ",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-27T17:00:00Z",
-    "episodeNumber": 38,
+    "episodeDate": "2026-12-29T17:00:00Z",
+    "episodeNumber": 39,
     "lengthMin": 2,
     "mediaTypes": [
       {
@@ -321,7 +203,7 @@
           "nodes": [
             {
               "episode": 39,
-              "airingAt": "2027-01-03T17:00:00Z"
+              "airingAt": "2026-12-29T17:00:00Z"
             }
           ]
         }
@@ -397,8 +279,8 @@
     "native": "デモンズ・クレスト",
     "delayedFrom": "0001-01-01T12:00:00Z",
     "delayedUntil": "0001-01-01T12:00:00Z",
-    "episodeDate": "2026-12-25T12:00:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2027-01-01T12:00:00Z",
+    "episodeNumber": 10,
     "lengthMin": 23,
     "mediaTypes": [
       {
@@ -449,8 +331,8 @@
     "native": "ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー",
     "delayedFrom": "0001-01-01T08:00:00Z",
     "delayedUntil": "0001-01-01T08:00:00Z",
-    "episodeDate": "2026-12-23T08:00:00Z",
-    "episodeNumber": 1,
+    "episodeDate": "2026-12-30T08:00:00Z",
+    "episodeNumber": 2,
     "episodes": 8,
     "lengthMin": 25,
     "mediaTypes": [
@@ -505,8 +387,8 @@
     "native": "ドラゴンボール超 ビルス",
     "delayedFrom": "0001-01-01T16:00:00Z",
     "delayedUntil": "0001-01-01T16:00:00Z",
-    "episodeDate": "2026-12-24T16:00:00Z",
-    "episodeNumber": 7,
+    "episodeDate": "2026-12-31T16:00:00Z",
+    "episodeNumber": 8,
     "lengthMin": 23,
     "mediaTypes": [
       {
@@ -553,82 +435,14 @@
     "addedAt": "2026-11-08T16:00:00Z"
   },
   {
-    "title": "GROTESQQQUE",
-    "route": "grotesqqque",
-    "native": "GROTESQQQUE-グロテスク-",
-    "delayedFrom": "0001-01-01T15:00:00Z",
-    "delayedUntil": "0001-01-01T15:00:00Z",
-    "episodeDate": "2026-12-24T15:00:00Z",
-    "episodeNumber": 3,
-    "subtractedEpisodeNumber": 1,
-    "episodes": 3,
-    "lengthMin": 34,
-    "mediaTypes": [
-      {
-        "name": "Movie",
-        "route": "movie"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 178972,
-        "idMal": 59217,
-        "title": {
-          "romaji": "GROTESQQQUE",
-          "english": "GROTESQQQUE",
-          "native": "GROTESQQQUE-グロテスク-"
-        },
-        "format": "MOVIE",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Drama",
-          "Sci-Fi",
-          "Slice of Life",
-          "Supernatural"
-        ],
-        "episodes": 3,
-        "duration": 35,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178972-THp4trZ9uR9b.jpg",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178972-THp4trZ9uR9b.jpg",
-          "color": "#f1e40d"
-        },
-        "isAdult": false,
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178972-ep3xPXU4ND07.jpg",
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 1,
-              "airingAt": "2026-12-24T15:00:00Z"
-            },
-            {
-              "episode": 2,
-              "airingAt": "2026-12-24T15:00:00Z"
-            },
-            {
-              "episode": 3,
-              "airingAt": "2026-12-24T15:00:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": false,
-    "addedAt": "2026-12-24T15:45:27Z"
-  },
-  {
     "title": "Hotaru no Yomeiri",
     "route": "hotaru-no-yomeiri",
     "romaji": "Hotaru no Yomeiri",
     "english": "Firefly Wedding",
     "native": "ホタルの嫁入り",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-25T16:00:00Z",
     "delayedUntil": "2027-01-01T16:00:00Z",
-    "episodeDate": "2026-12-25T16:00:00Z",
+    "episodeDate": "2027-01-01T16:00:00Z",
     "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 23,
@@ -682,10 +496,9 @@
     "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
     "english": "The Iceblade Sorcerer Shall Rule the World II",
     "native": "冰剣の魔術師が世界を統べるII",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-24T17:00:00Z",
     "delayedUntil": "2026-12-31T17:00:00Z",
-    "episodeDate": "2026-12-24T17:00:00Z",
+    "episodeDate": "2026-12-31T17:00:00Z",
     "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 24,
@@ -741,8 +554,8 @@
     "native": "淫獄団地",
     "delayedFrom": "0001-01-01T04:00:00Z",
     "delayedUntil": "0001-01-01T04:00:00Z",
-    "episodeDate": "2026-12-24T04:00:00Z",
-    "episodeNumber": 7,
+    "episodeDate": "2026-12-31T04:00:00Z",
+    "episodeNumber": 8,
     "episodes": 12,
     "lengthMin": 3,
     "mediaTypes": [
@@ -795,8 +608,8 @@
     "native": "彼女の友達",
     "delayedFrom": "0001-01-01T02:30:00Z",
     "delayedUntil": "0001-01-01T02:30:00Z",
-    "episodeDate": "2026-12-26T02:30:00Z",
-    "episodeNumber": 2,
+    "episodeDate": "2027-01-02T02:30:00Z",
+    "episodeNumber": 3,
     "episodes": 12,
     "lengthMin": 12,
     "mediaTypes": [
@@ -896,121 +709,6 @@
     "addedAt": "2027-01-06T14:00:00Z"
   },
   {
-    "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-    "route": "kikansha-no-mahou-wa-tokubetsu-desu-season-2",
-    "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-    "english": "A Returner's Magic Should Be Special 2nd Season",
-    "native": "帰還者の魔法は特別です2期",
-    "delayedFrom": "0001-01-01T17:15:00Z",
-    "delayedUntil": "0001-01-01T17:15:00Z",
-    "episodeDate": "2026-12-23T17:15:00Z",
-    "episodeNumber": 12,
-    "episodes": 12,
-    "lengthMin": 23,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 172192,
-        "idMal": 57612,
-        "title": {
-          "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-          "english": "A Returner's Magic Should be Special Season 2",
-          "native": "帰還者の魔法は特別です 第2期"
-        },
-        "format": "TV",
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "episodes": 12,
-        "duration": 24,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx172192-W7P5xEUaxF3y.jpg",
-          "color": "#f19328"
-        },
-        "isAdult": false,
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172192-jibcmb7wdbzk.jpg",
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 12,
-              "airingAt": "2026-12-23T17:15:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-07T17:15:00Z"
-  },
-  {
-    "title": "Koori no Jouheki 2nd Season",
-    "route": "koori-no-jouheki-2nd-season",
-    "romaji": "Koori no Jouheki 2nd Season",
-    "english": "The Ramparts of Ice 2nd Season",
-    "native": "氷の城壁 第2期",
-    "delayedFrom": "0001-01-01T15:30:00Z",
-    "delayedUntil": "0001-01-01T15:30:00Z",
-    "episodeDate": "2026-12-24T15:30:00Z",
-    "episodeNumber": 13,
-    "episodes": 13,
-    "lengthMin": 23,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 213805,
-        "idMal": 64534,
-        "title": {
-          "romaji": "Koori no Jouheki 2nd Season",
-          "english": "The Ramparts of Ice Season 2",
-          "native": "氷の城壁 第2期"
-        },
-        "format": "TV",
-        "genres": [
-          "Comedy",
-          "Drama",
-          "Romance",
-          "Slice of Life"
-        ],
-        "episodes": 13,
-        "duration": 25,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213805-Nokui3uWlIlw.png",
-          "color": "#e4a143"
-        },
-        "isAdult": false,
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213805-DKKoBepaY2bj.jpg",
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 13,
-              "airingAt": "2026-12-24T15:30:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-01T15:30:00Z"
-  },
-  {
     "title": "Kuroneko to Majo no Kyoushitsu",
     "route": "kuroneko-to-majo-no-kyoushitsu",
     "romaji": "Kuroneko to Majo no Kyoushitsu",
@@ -1018,8 +716,8 @@
     "native": "黒猫と魔女の教室",
     "delayedFrom": "0001-01-01T16:00:00Z",
     "delayedUntil": "0001-01-01T16:00:00Z",
-    "episodeDate": "2026-12-22T16:00:00Z",
-    "episodeNumber": 6,
+    "episodeDate": "2026-12-29T16:00:00Z",
+    "episodeNumber": 7,
     "episodes": 24,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1073,10 +771,9 @@
     "romaji": "Kusuriya no Hitorigoto 3rd Season",
     "english": "The Apothecary Diaries 3rd Season",
     "native": "薬屋のひとりごと 第3期",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-25T15:00:00Z",
     "delayedUntil": "2027-01-01T15:00:00Z",
-    "episodeDate": "2026-12-25T15:00:00Z",
+    "episodeDate": "2027-01-01T15:00:00Z",
     "episodeNumber": 11,
     "episodes": 12,
     "lengthMin": 24,
@@ -1130,10 +827,9 @@
     "romaji": "Kyoufu Collector",
     "english": "Horror Collector",
     "native": "恐怖コレクター",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-26T17:15:00Z",
     "delayedUntil": "2027-01-02T17:15:00Z",
-    "episodeDate": "2026-12-26T17:15:00Z",
+    "episodeDate": "2027-01-02T17:15:00Z",
     "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 25,
@@ -1189,8 +885,8 @@
     "native": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-23T17:00:00Z",
-    "episodeNumber": 6,
+    "episodeDate": "2026-12-30T17:00:00Z",
+    "episodeNumber": 7,
     "episodes": 25,
     "lengthMin": 24,
     "mediaTypes": [
@@ -1241,10 +937,9 @@
     "title": "Magic Knight Rayearth (2026)",
     "route": "magic-knight-rayearth-shin-anime",
     "native": "魔法騎士レイアース (2026)",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-23T15:15:00Z",
     "delayedUntil": "2026-12-30T15:15:00Z",
-    "episodeDate": "2026-12-23T15:15:00Z",
+    "episodeDate": "2026-12-30T15:15:00Z",
     "episodeNumber": 10,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1411,72 +1106,13 @@
     "addedAt": "2026-10-03T15:00:00Z"
   },
   {
-    "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
-    "route": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
-    "romaji": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
-    "english": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-    "native": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
-    "delayedFrom": "0001-01-01T14:00:00Z",
-    "delayedUntil": "0001-01-01T14:00:00Z",
-    "episodeDate": "2026-12-27T14:00:00Z",
-    "episodeNumber": 13,
-    "episodes": 13,
-    "lengthMin": 23,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 186541,
-        "idMal": 60948,
-        "title": {
-          "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-          "english": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-          "native": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
-        },
-        "format": "TV",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Drama",
-          "Mecha",
-          "Romance",
-          "Sci-Fi"
-        ],
-        "episodes": 13,
-        "duration": 24,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186541-caYpLsLmbCh7.jpg",
-          "color": "#d6bb78"
-        },
-        "isAdult": false,
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 13,
-              "airingAt": "2026-12-27T14:00:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-04T13:30:00Z"
-  },
-  {
     "title": "One Piece",
     "route": "one-piece",
     "native": "ワンピース",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-22T17:00:00Z",
-    "episodeNumber": 1165,
+    "episodeDate": "2026-12-29T17:00:00Z",
+    "episodeNumber": 1166,
     "lengthMin": 24,
     "mediaTypes": [
       {
@@ -1531,8 +1167,8 @@
     "native": "PSYЯEN -サイレン-",
     "delayedFrom": "2026-12-14T14:30:00Z",
     "delayedUntil": "2026-12-21T14:30:00Z",
-    "episodeDate": "2026-12-21T14:30:00Z",
-    "episodeNumber": 7,
+    "episodeDate": "2026-12-28T14:30:00Z",
+    "episodeNumber": 8,
     "episodes": 10,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1586,8 +1222,8 @@
     "native": "リラックマ ～ごゆるり夢の旅～",
     "delayedFrom": "2026-09-26T02:00:00Z",
     "delayedUntil": "2026-10-03T02:00:00Z",
-    "episodeDate": "2026-12-26T02:00:00Z",
-    "episodeNumber": 38,
+    "episodeDate": "2027-01-02T02:00:00Z",
+    "episodeNumber": 39,
     "lengthMin": 1,
     "mediaTypes": [
       {
@@ -1638,10 +1274,9 @@
     "romaji": "Sasaki to Pii-chan 2nd Season",
     "english": "Sasaki and Peeps 2nd Season",
     "native": "佐々木とピーちゃん 第２期",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-23T13:00:00Z",
     "delayedUntil": "2026-12-30T13:00:00Z",
-    "episodeDate": "2026-12-23T13:00:00Z",
+    "episodeDate": "2026-12-30T13:00:00Z",
     "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 24,
@@ -1698,8 +1333,8 @@
     "native": "さわらないで小手指くん",
     "delayedFrom": "0001-01-01T02:00:00Z",
     "delayedUntil": "0001-01-01T02:00:00Z",
-    "episodeDate": "2026-12-26T02:00:00Z",
-    "episodeNumber": 5,
+    "episodeDate": "2027-01-02T02:00:00Z",
+    "episodeNumber": 6,
     "episodes": 12,
     "lengthMin": 12,
     "mediaTypes": [
@@ -1756,8 +1391,8 @@
     "native": "生徒会にも穴はある！",
     "delayedFrom": "0001-01-01T18:00:00Z",
     "delayedUntil": "0001-01-01T18:00:00Z",
-    "episodeDate": "2026-12-26T18:00:00Z",
-    "episodeNumber": 9,
+    "episodeDate": "2027-01-02T18:00:00Z",
+    "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -1811,10 +1446,9 @@
     "romaji": "Sekai Saikyou no Majo, Hajimemashita",
     "english": "The World's Strongest Witch",
     "native": "世界最強の魔女、始めました",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-23T13:00:00Z",
     "delayedUntil": "2026-12-30T13:00:00Z",
-    "episodeDate": "2026-12-23T13:00:00Z",
+    "episodeDate": "2026-12-30T13:00:00Z",
     "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 23,
@@ -1869,10 +1503,9 @@
     "romaji": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
     "english": "The Prince of Tennis II U-17 WORLD CUP: The Final Tryouts",
     "native": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-23T16:00:00Z",
     "delayedUntil": "2026-12-30T16:00:00Z",
-    "episodeDate": "2026-12-23T16:00:00Z",
+    "episodeDate": "2026-12-30T16:00:00Z",
     "episodeNumber": 11,
     "episodes": 13,
     "lengthMin": 23,
@@ -1926,10 +1559,9 @@
     "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
     "english": "Full Clearing Another World under a Goddess with Zero Believers",
     "native": "信者ゼロの女神サマと始める異世界攻略",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-27T14:30:00Z",
     "delayedUntil": "2027-01-03T14:30:00Z",
-    "episodeDate": "2026-12-27T14:30:00Z",
+    "episodeDate": "2027-01-03T14:30:00Z",
     "episodeNumber": 10,
     "episodes": 12,
     "lengthMin": 23,
@@ -1982,10 +1614,9 @@
     "romaji": "Tantei wa Mou, Shindeiru. 2nd Season",
     "english": "The Detective Is Already Dead 2nd Season",
     "native": "探偵はもう、死んでいる。Season2",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-23T13:30:00Z",
     "delayedUntil": "2026-12-30T13:30:00Z",
-    "episodeDate": "2026-12-23T13:30:00Z",
+    "episodeDate": "2026-12-30T13:30:00Z",
     "episodeNumber": 10,
     "episodes": 13,
     "lengthMin": 23,
@@ -2040,10 +1671,9 @@
     "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
     "english": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World 3rd Season",
     "native": "転生貴族、鑑定スキルで成り上がる 第3期",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-27T15:00:00Z",
     "delayedUntil": "2027-01-03T15:00:00Z",
-    "episodeDate": "2026-12-27T15:00:00Z",
+    "episodeDate": "2027-01-03T15:00:00Z",
     "episodeNumber": 12,
     "episodes": 12,
     "lengthMin": 23,
@@ -2098,8 +1728,8 @@
     "native": "転生したら剣でした2",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-23T17:00:00Z",
-    "episodeNumber": 10,
+    "episodeDate": "2026-12-30T17:00:00Z",
+    "episodeNumber": 11,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2155,8 +1785,8 @@
     "native": "てつりょー！meet with 鉄道むすめ",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-23T17:00:00Z",
-    "episodeNumber": 2,
+    "episodeDate": "2026-12-30T17:00:00Z",
+    "episodeNumber": 3,
     "episodes": 12,
     "lengthMin": 23,
     "mediaTypes": [
@@ -2203,130 +1833,14 @@
     "addedAt": "2026-12-16T17:00:00Z"
   },
   {
-    "title": "Tokyo Revengers: Santen Sensou-hen",
-    "route": "tokyo-revengers-zoku-hen",
-    "romaji": "Tokyo Revengers: Santen Sensou-hen",
-    "english": "Tokyo Revengers: War of the Three Titans Arc",
-    "native": "東京リベンジャーズ 三天戦争編",
-    "delayedFrom": "0001-01-01T17:00:00Z",
-    "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-25T17:00:00Z",
-    "episodeNumber": 13,
-    "episodes": 13,
-    "lengthMin": 23,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 178083,
-        "idMal": 59088,
-        "title": {
-          "romaji": "Tokyo Revengers: Santen Sensou-hen",
-          "english": "Tokyo Revengers: War of the Three Titans Arc",
-          "native": "東京リベンジャーズ 三天戦争編"
-        },
-        "format": "TV",
-        "genres": [
-          "Action",
-          "Drama",
-          "Romance",
-          "Supernatural"
-        ],
-        "episodes": 13,
-        "duration": 24,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
-          "color": "#c99350"
-        },
-        "isAdult": false,
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 13,
-              "airingAt": "2026-12-25T17:00:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-02T10:00:00Z"
-  },
-  {
-    "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-    "route": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu",
-    "romaji": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-    "english": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-    "native": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
-    "delayedFrom": "0001-01-01T15:30:00Z",
-    "delayedUntil": "0001-01-01T15:30:00Z",
-    "episodeDate": "2026-12-22T15:30:00Z",
-    "episodeNumber": 12,
-    "episodes": 12,
-    "lengthMin": 23,
-    "mediaTypes": [
-      {
-        "name": "TV",
-        "route": "tv"
-      }
-    ],
-    "unaired": false,
-    "media": {
-      "media": {
-        "id": 207329,
-        "idMal": 63431,
-        "title": {
-          "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-          "english": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-          "native": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
-        },
-        "format": "TV",
-        "genres": [
-          "Adventure",
-          "Comedy",
-          "Fantasy",
-          "Slice of Life"
-        ],
-        "episodes": 12,
-        "duration": 24,
-        "seasonYear": 2026,
-        "coverImage": {
-          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207329-6VPeZIDfF4Sr.png",
-          "color": "#f1e4c9"
-        },
-        "isAdult": false,
-        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/207329-LxklpeDTlJew.jpg",
-        "airingSchedule": {
-          "nodes": [
-            {
-              "episode": 12,
-              "airingAt": "2026-12-22T15:30:00Z"
-            }
-          ]
-        }
-      }
-    },
-    "verified": true,
-    "addedAt": "2026-10-06T15:00:00Z"
-  },
-  {
     "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
     "route": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
     "romaji": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
     "english": "The Exiled Heavy Knight Knows How to Game the System",
     "native": "追放された転生重騎士はゲーム知識で無双する",
-    "delayedText": "Delayed",
     "delayedFrom": "2026-12-24T16:00:00Z",
     "delayedUntil": "2026-12-31T16:00:00Z",
-    "episodeDate": "2026-12-24T16:00:00Z",
+    "episodeDate": "2026-12-31T16:00:00Z",
     "episodeNumber": 24,
     "episodes": 26,
     "lengthMin": 23,
@@ -2379,8 +1893,8 @@
     "native": "うる星やつら (2022) 第2期",
     "delayedFrom": "0001-01-01T17:00:00Z",
     "delayedUntil": "0001-01-01T17:00:00Z",
-    "episodeDate": "2026-12-23T17:00:00Z",
-    "episodeNumber": 1,
+    "episodeDate": "2026-12-30T17:00:00Z",
+    "episodeNumber": 2,
     "episodes": 23,
     "lengthMin": 24,
     "mediaTypes": [
