@@ -109,11 +109,11 @@
       "nodes": [
         {
           "episode": 39,
-          "airingAt": 1798563600
+          "airingAt": 1798581600
         },
         {
           "episode": 40,
-          "airingAt": 1798822800
+          "airingAt": 1798840800
         },
         {
           "episode": 41,
@@ -1192,12 +1192,17 @@
     "airingSchedule": {
       "nodes": [
         {
+          "episode": 8,
+          "airingAt": 1799073000,
+          "delayed": true
+        },
+        {
           "episode": 9,
-          "airingAt": 1799073000
+          "airingAt": 1799677800
         },
         {
           "episode": 10,
-          "airingAt": 1799677800
+          "airingAt": 1800282600
         }
       ]
     }
