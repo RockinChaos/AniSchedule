@@ -16,7 +16,10 @@ const currentWeekOnlyDubEpisodes = [
     { route: 'black-clover-2nd-season', id: 195604, episode: 10 },
     { route: 'black-clover-2nd-season', id: 195604, episode: 9 },
     { route: 'marronnier-oukoku-no-shichinin-no-kishi', id: 212799, episode: 12 },
-    { route: 'marronnier-oukoku-no-shichinin-no-kishi', id: 212799, episode: 11 }
+    { route: 'marronnier-oukoku-no-shichinin-no-kishi', id: 212799, episode: 11 },
+    { route: 'kusuriya-no-hitorigoto-zoku-hen', id: 195516, episode: 10 },
+    { route: 'kusuriya-no-hitorigoto-zoku-hen', id: 195516, episode: 9 },
+    { route: 'kusuriya-no-hitorigoto-zoku-hen', id: 195516, episode: 8 }
 ]
 
 // query animeschedule for the proper timetables //
