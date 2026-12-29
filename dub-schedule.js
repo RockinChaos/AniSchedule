@@ -12,7 +12,11 @@ const currentWeekOnlyDubEpisodes = [
     { route: 'yu-gi-oh-go-rush', id: 142842, episode: 68 },
     { route: 'ao-ashi-2nd-season', id: 191788, episode: 10 },
     { route: 'ao-ashi-2nd-season', id: 191788, episode: 9 },
-    { route: 'ao-ashi-2nd-season', id: 191788, episode: 8 }
+    { route: 'ao-ashi-2nd-season', id: 191788, episode: 8 },
+    { route: 'black-clover-2nd-season', id: 195604, episode: 10 },
+    { route: 'black-clover-2nd-season', id: 195604, episode: 9 },
+    { route: 'marronnier-oukoku-no-shichinin-no-kishi', id: 212799, episode: 12 },
+    { route: 'marronnier-oukoku-no-shichinin-no-kishi', id: 212799, episode: 11 }
 ]
 
 // query animeschedule for the proper timetables //
