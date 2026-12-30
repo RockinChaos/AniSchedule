@@ -1,6 +1,6 @@
 // noinspection JSUnresolvedReference,NpmUsedModulesInstalled
 
-import { calculateWeeksToFetch, delay, daysAgo, fixTime, getWeeksInYear, loadJSON, past, saveJSON, weeksDifference, durationMap, mediaTypeMap, omitNullish, checkThreshold, toSeconds, cadence } from './utils/util.js'
+import { calculateWeeksToFetch, delay, daysAgo, fixTime, getWeeksInYear, loadJSON, past, saveJSON, weeksDifference, durationMap, mediaTypeMap, omitNullish, checkThreshold, toSeconds, cadence, splitMalId } from './utils/util.js'
 import path from 'path'
 
 const readableDubSchedulePath = './readable/v2/dub-schedule-readable.json'
@@ -602,7 +602,7 @@ export async function updateDubFeed(scheduleUpdate = false, newSchedule, timetab
         const metadata = entry => omitNullish({
             ...entry,
             // Episode zero can refer to a separate MAL special.
-            idMal: entry.episode.aired === 0 ? entry.idMal : (media.idMal ?? entry.idMal),
+            idMal: entry.episode.aired === 0 ? entry.idMal : (splitMalId(media.id, entry.episode.aired) ?? media.idMal ?? entry.idMal),
             format: media.format ?? entry.format,
             duration: media.duration ?? entry.duration ?? durationMap[media.format]
         })

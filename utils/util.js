@@ -91,6 +91,15 @@ export const durationMap = { // guesstimate durations based off format type.
     null: 5,
 }
 
+// AniList keeps these episodes in one entry, but MAL lists them under a separate one.
+const splitMalEpisodes = [
+    { id: 153406, idMal: 59989, from: 14, to: 26 } // Tower of God Season 2, second half.
+]
+
+export function splitMalId(id, episode) {
+    return splitMalEpisodes.find(split => split.id === id && episode >= split.from && episode <= split.to)?.idMal
+}
+
 export function mediaTypeMap(mediaType) {
     if (!mediaType) return null
     switch (mediaType.toUpperCase()?.replace('-', '_')?.replace('_CHINESE', '')) {

@@ -1,6 +1,6 @@
 // noinspection JSUnresolvedReference,NpmUsedModulesInstalled
 
-import { past, loadJSON, saveJSON, omitNullish, durationMap } from './utils/util.js'
+import { past, loadJSON, saveJSON, omitNullish, durationMap, splitMalId } from './utils/util.js'
 import path from 'path'
 
 let updatedSubbedEpisodes = false
@@ -83,10 +83,11 @@ export async function fetchSubSchedule() {
             let modified = false
             media.forEach(entry => {
                 (type !== 'Hentai' ? existingSubbedFeed : existingHentaiFeed).filter(media => media.id === entry.id).forEach(episode => {
-                    if ((entry.idMal && (episode.idMal !== entry.idMal && episode.episode.aired !== 0)) || (episode.format !== entry.format) || (episode.duration !== (entry.duration ? entry.duration : durationMap[entry.format]))) {
+                    const idMal = splitMalId(entry.id, episode.episode.aired) ?? entry.idMal
+                    if ((idMal && (episode.idMal !== idMal && episode.episode.aired !== 0)) || (episode.format !== entry.format) || (episode.duration !== (entry.duration ? entry.duration : durationMap[entry.format]))) {
                         changes.push(`(${type}) Updated Episode ${episode.episode.aired} for ${entry.title.english ?? entry.title.romaji ?? entry.title.native} to correct its idMal, format, and duration.`)
                         console.log(`(${type}) Updated Episode ${episode.episode.aired} for ${entry.title.english ?? entry.title.romaji ?? entry.title.native} to correct its idMal, format, and duration as it was found to be different than the current airing schedule.`)
-                        if (entry.idMal && episode.episode.aired !== 0) episode.idMal = entry.idMal
+                        if (idMal && episode.episode.aired !== 0) episode.idMal = idMal
                         episode.format = entry.format
                         episode.duration = entry.duration ? entry.duration : durationMap[entry.format]
                         modified = true
