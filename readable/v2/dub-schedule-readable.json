@@ -151,6 +151,39 @@
     }
   },
   {
+    "id": 142842,
+    "idMal": 50607,
+    "title": {
+      "romaji": "Yu☆Gi☆Oh! GO RUSH!!",
+      "english": "Yu-Gi-Oh! GO RUSH!!",
+      "native": "遊☆戯☆王ゴーラッシュ!!"
+    },
+    "format": "TV",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "episodes": 151,
+    "duration": 24,
+    "seasonYear": 2022,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142842-sz1cRActqBe3.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx142842-sz1cRActqBe3.jpg",
+      "color": "#35bbff"
+    },
+    "isAdult": false,
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 69,
+          "airingAt": 1801310400,
+          "delayed": true
+        }
+      ]
+    }
+  },
+  {
     "id": 152677,
     "idMal": 52480,
     "title": {

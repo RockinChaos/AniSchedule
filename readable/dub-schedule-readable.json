@@ -2044,5 +2044,60 @@
     },
     "verified": false,
     "addedAt": "2027-01-22T08:00:00Z"
+  },
+  {
+    "title": "Yu☆Gi☆Oh! Go Rush!!",
+    "route": "yu-gi-oh-go-rush",
+    "native": "遊☆戯☆王ゴーラッシュ!!",
+    "delayedText": "Break",
+    "delayedFrom": "2026-10-26T12:00:00Z",
+    "delayedUntil": "2027-01-30T12:00:00Z",
+    "episodeDate": "2026-12-30T12:00:00Z",
+    "episodeNumber": 69,
+    "episodes": 151,
+    "lengthMin": 24,
+    "mediaTypes": [
+      {
+        "name": "TV",
+        "route": "tv"
+      }
+    ],
+    "unaired": false,
+    "media": {
+      "media": {
+        "id": 142842,
+        "idMal": 50607,
+        "title": {
+          "romaji": "Yu☆Gi☆Oh! GO RUSH!!",
+          "english": "Yu-Gi-Oh! GO RUSH!!",
+          "native": "遊☆戯☆王ゴーラッシュ!!"
+        },
+        "format": "TV",
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Sci-Fi"
+        ],
+        "episodes": 151,
+        "duration": 24,
+        "seasonYear": 2022,
+        "coverImage": {
+          "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142842-sz1cRActqBe3.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx142842-sz1cRActqBe3.jpg",
+          "color": "#35bbff"
+        },
+        "isAdult": false,
+        "airingSchedule": {
+          "nodes": [
+            {
+              "episode": 69,
+              "airingAt": "2027-01-30T12:00:00Z"
+            }
+          ]
+        }
+      }
+    },
+    "verified": false,
+    "addedAt": "2026-12-30T04:00:29Z"
   }
 ]
