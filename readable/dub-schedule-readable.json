@@ -231,7 +231,7 @@
         "route": "tv-short"
       }
     ],
-    "unaired": true,
+    "unaired": false,
     "media": {
       "media": {
         "id": 208025,
@@ -261,8 +261,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 1,
-              "airingAt": "2026-12-30T17:00:00Z"
+              "episode": 2,
+              "airingAt": "2027-01-06T17:00:00Z"
             }
           ]
         }
@@ -923,8 +923,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 7,
-              "airingAt": "2026-12-30T17:00:00Z"
+              "episode": 8,
+              "airingAt": "2027-01-06T17:00:00Z"
             }
           ]
         }
@@ -1768,8 +1768,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 11,
-              "airingAt": "2026-12-30T17:00:00Z"
+              "episode": 12,
+              "airingAt": "2027-01-06T17:00:00Z"
             }
           ]
         }
@@ -1823,14 +1823,14 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 3,
-              "airingAt": "2026-12-30T17:00:00Z"
+              "episode": 4,
+              "airingAt": "2027-01-06T17:00:00Z"
             }
           ]
         }
       }
     },
-    "verified": false,
+    "verified": true,
     "addedAt": "2026-12-16T17:00:00Z"
   },
   {
@@ -1934,8 +1934,8 @@
         "airingSchedule": {
           "nodes": [
             {
-              "episode": 2,
-              "airingAt": "2026-12-30T17:00:00Z"
+              "episode": 3,
+              "airingAt": "2027-01-06T17:00:00Z"
             }
           ]
         }
