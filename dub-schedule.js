@@ -66,9 +66,10 @@ function delayKey(entry) {
  * @param {Array<Object>} resolvedEntries Entries matched to AniList media, each with a route and media object.
  * @param {string[]} [customRoutes=[]] Routes that use the resolved entry itself instead of timetable rows.
  * @param {string[]} [currentRoutes] Routes still airing, used to predict future episodes. Defaults to every resolved route.
+ * @param {Object[]} [feed=[]] Released episodes from the dub feed, used to recognize batches that are already out.
  * @return {Object[]} Media objects sorted by id, each with an airingSchedule of episode nodes. Nullish values are omitted.
  */
-export function buildDubSchedule(weeks, resolvedEntries, customRoutes = [], currentRoutes = resolvedEntries.map(entry => entry.route)) {
+export function buildDubSchedule(weeks, resolvedEntries, customRoutes = [], currentRoutes = resolvedEntries.map(entry => entry.route), feed = []) {
     const rowsByRoute = new Map()
     const customRouteSet = new Set(customRoutes)
     const { startYear, startWeek } = calculateWeeksToFetch()
@@ -114,11 +115,18 @@ export function buildDubSchedule(weeks, resolvedEntries, customRoutes = [], curr
             const episodes = rowEpisodes(row)
             const delayedIndefinitely = !!row.delayedIndefinitely && episodes[0] === indefiniteFirst
             const key = delayKey(row)
-            const delayed = !row.delayedIndefinitely && key !== null && episodes[0] === delayedGroups.get(key) && toSeconds(row.delayedUntil) >= toSeconds(row.episodeDate)
+            const delayed = !row.delayedIndefinitely && key !== null && !isBeforeDelay(row) && episodes[0] === delayedGroups.get(key) && toSeconds(row.delayedUntil) >= toSeconds(row.episodeDate)
             const date = delayed && toSeconds(row.delayedUntil) > toSeconds(row.episodeDate) ? row.delayedUntil : row.episodeDate
             const airingAt = toSeconds(date)
             if (airingAt === null && !delayedIndefinitely) continue
-            for (const episode of episodes) {
+            // A new week can keep the first episode of the last batch, so 10-11 becomes 10-12 when only 12 is new.
+            // Keep the date of a batch that is already out, unless this row says that date was delayed.
+            const releasedAt = episode => toSeconds(feed.find(item => item.id === media.id && item.episode.aired === episode
+              && !currentWeekOnlyDubEpisodes.some(override => override.id === media.id && override.episode === episode))?.episode.airedAt)
+            const batchDate = customRouteSet.has(entry.route) ? null : releasedAt(episodes[0])
+            const wasDelayed = key !== null && batchDate >= toSeconds(row.delayedFrom) && batchDate < toSeconds(row.delayedUntil)
+            const repeated = batchDate !== null && batchDate < airingAt && !wasDelayed ? episodes.findIndex(episode => releasedAt(episode) !== batchDate) : 0
+            for (const episode of repeated > 1 ? episodes.slice(repeated) : episodes) {
                 if (episode < 0) continue
                 if (!currentWeekRows.has(row) && currentWeekOnlyDubEpisodes.some(override => override.id === media.id && override.episode === episode)) continue
                 const node = delayedIndefinitely
@@ -502,7 +510,7 @@ export async function fetchDubSchedule() {
     const references = customHistory.filter(entry => customDubs.some(dub => dub.route === entry.route)).map(entry => ({
         ...entry, media: resolvedEntries.find(resolved => resolved.route === entry.route)?.media
     }))
-    const correctionSchedule = buildDubSchedule(fetchedWeeks, [...resolvedEntries, ...references], customRoutes, airingLists.map(entry => entry.route))
+    const correctionSchedule = buildDubSchedule(fetchedWeeks, [...resolvedEntries, ...references], customRoutes, airingLists.map(entry => entry.route), loadJSON(path.join('./raw/dub-episode-feed.json')))
     // Omitted titles still need feed reconciliation, only suspended nodes remain on the public schedule.
     for (const media of existingSchedule) {
         if (!correctionSchedule.some(entry => entry.id === media.id || (media.idMal && entry.idMal === media.idMal))
@@ -665,10 +673,12 @@ export async function updateDubFeed(scheduleUpdate = false, newSchedule, timetab
         // Match the same release slot one week apart, including multi-day schedules.
         const singles = dated.filter(node => dated.filter(other => other.airingAt === node.airingAt).length === 1 && !node.delayed)
         let episodesPerWeek = 1
+        let weekly = false
         for (const node of singles) {
             const nextWeek = singles.find(other => other.episode > node.episode && other.airingAt === node.airingAt + week)
-            if (nextWeek) { episodesPerWeek = nextWeek.episode - node.episode; break }
+            if (nextWeek) { episodesPerWeek = nextWeek.episode - node.episode; weekly = true; break }
         }
+        const isBatch = node => dated.filter(other => other.airingAt === node?.airingAt).length > 1
         const firstLogged = exactFeed.filter(entry => entry.id === media.id).sort((a, b) => a.episode.aired - b.episode.aired)[0]
         // fix for when no episodes in the feed but episode(s) have already aired
         // Repair missing premieres only near the start of a series. A high-numbered
@@ -685,8 +695,21 @@ export async function updateDubFeed(scheduleUpdate = false, newSchedule, timetab
               .sort((a, b) => Math.abs(a.episode - episode) - Math.abs(b.episode - episode) || b.episode - a.episode)[0]
             let airingAt = before && after && before.airingAt === after.airingAt ? before.airingAt
               : anchor ? anchor.airingAt + (episode - anchor.episode) / episodesPerWeek * week : null
-            // A compressed release gap is a batch, not a date before its preceding episode.
-            if (airingAt !== null && before && airingAt < before.airingAt) airingAt = before.airingAt
+            if (before && before.airingAt !== after?.airingAt) {
+                const gap = (after?.episode ?? Infinity) - before.episode
+                const extraWeeks = after ? (after.airingAt - before.airingAt) / week - gap / episodesPerWeek : 0
+                // A show that only releases in batches has no weekly slot to guess from.
+                const batchesOnly = !weekly && isBatch(before) && (gap > 2 || isBatch(dated.findLast(node => node.airingAt < before.airingAt)))
+                // Allow two days for weekday changes, and up to three skipped weeks.
+                const fitsWeekly = extraWeeks > -2 / 7 && (gap <= 2 || extraWeeks < 3 + 2 / 7) && airingAt > before.airingAt
+                if (batchesOnly || (after && !fitsWeekly)) {
+                    if (!after || after.airingAt < before.airingAt || isBatch(after)) {
+                        changes.push(`(Dub) Skipped Episode ${episode} of ${title} as the timetables never listed it and its date is unknown`)
+                        continue
+                    }
+                    airingAt = after.airingAt
+                }
+            }
             if (airingAt === null || airingAt * 1_000 > now || (after && airingAt > after.airingAt) || isWithdrawn(episode, airingAt)) continue
             feed.set(key(media.id, episode), metadata({
                 id: media.id,
