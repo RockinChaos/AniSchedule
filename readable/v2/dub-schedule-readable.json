@@ -951,12 +951,17 @@
     "airingSchedule": {
       "nodes": [
         {
+          "episode": 11,
+          "airingAt": 1799251200,
+          "delayed": true
+        },
+        {
           "episode": 12,
-          "airingAt": 1799251200
+          "airingAt": 1799856000
         },
         {
           "episode": 13,
-          "airingAt": 1799856000
+          "airingAt": 1800460800
         }
       ]
     }
