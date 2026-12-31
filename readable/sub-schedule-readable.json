@@ -1084,6 +1084,80 @@
     }
   },
   {
+    "id": 168102,
+    "title": {
+      "romaji": "Xing Men",
+      "english": "Star Gate",
+      "native": "星门"
+    },
+    "format": "ONA",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "episodes": 15,
+    "seasonYear": 2027,
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168102-wtI0o8nmm6bn.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx168102-wtI0o8nmm6bn.jpg",
+      "color": "#e4785d"
+    },
+    "isAdult": false,
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/168102-YvBqakCgiqBL.jpg",
+    "airingSchedule": {
+      "nodes": [
+        {
+          "episode": 4,
+          "airingAt": 1799287200
+        },
+        {
+          "episode": 5,
+          "airingAt": 1799287200
+        },
+        {
+          "episode": 6,
+          "airingAt": 1799892000
+        },
+        {
+          "episode": 7,
+          "airingAt": 1799892000
+        },
+        {
+          "episode": 8,
+          "airingAt": 1800496800
+        },
+        {
+          "episode": 9,
+          "airingAt": 1800496800
+        },
+        {
+          "episode": 10,
+          "airingAt": 1801101600
+        },
+        {
+          "episode": 11,
+          "airingAt": 1801101600
+        },
+        {
+          "episode": 12,
+          "airingAt": 1804125600
+        },
+        {
+          "episode": 13,
+          "airingAt": 1804125600
+        },
+        {
+          "episode": 14,
+          "airingAt": 1804730400
+        },
+        {
+          "episode": 15,
+          "airingAt": 1804730400
+        }
+      ]
+    }
+  },
+  {
     "id": 169579,
     "idMal": 56732,
     "title": {
@@ -6579,6 +6653,7 @@
   },
   {
     "id": 211258,
+    "idMal": 63998,
     "title": {
       "romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
       "english": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
@@ -8979,6 +9054,7 @@
   },
   {
     "id": 217433,
+    "idMal": 65078,
     "title": {
       "romaji": "Mera×Death: Shinigami to Boku no Ijou na Koi",
       "native": "メラ×デス 死神と僕の異常な恋"
