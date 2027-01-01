@@ -8661,10 +8661,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 1,
-          "airingAt": 1798822800
-        },
-        {
           "episode": 2,
           "airingAt": 1799427600
         },
@@ -8709,8 +8705,7 @@
           "airingAt": 1805475600
         }
       ]
-    },
-    "unaired": true
+    }
   },
   {
     "id": 217011,
