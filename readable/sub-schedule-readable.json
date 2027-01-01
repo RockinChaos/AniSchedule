@@ -3842,10 +3842,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 4,
-          "airingAt": 1798772400
-        },
-        {
           "episode": 5,
           "airingAt": 1799377200
         },
@@ -3940,6 +3936,10 @@
         {
           "episode": 28,
           "airingAt": 1813287600
+        },
+        {
+          "episode": 29,
+          "airingAt": 1813892400
         }
       ]
     }
