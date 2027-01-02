@@ -395,10 +395,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 948,
-          "airingAt": 1798876800
-        },
-        {
           "episode": 949,
           "airingAt": 1799481600
         },
@@ -493,6 +489,10 @@
         {
           "episode": 972,
           "airingAt": 1813392000
+        },
+        {
+          "episode": 973,
+          "airingAt": 1813996800
         }
       ]
     }
@@ -1108,9 +1108,8 @@
     ],
     "seasonYear": 2027,
     "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-KxMH0iq7jlPr.png",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx169579-KxMH0iq7jlPr.png",
-      "color": "#e4bbf1"
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-6g7ZESYTplkG.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx169579-6g7ZESYTplkG.jpg"
     },
     "isAdult": false,
     "airingSchedule": {
