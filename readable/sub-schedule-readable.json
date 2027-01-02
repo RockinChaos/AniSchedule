@@ -142,10 +142,6 @@
     "airingSchedule": {
       "nodes": [
         {
-          "episode": 1368,
-          "airingAt": 1798875000
-        },
-        {
           "episode": 1369,
           "airingAt": 1799479800
         },
@@ -240,6 +236,10 @@
         {
           "episode": 1392,
           "airingAt": 1813390200
+        },
+        {
+          "episode": 1393,
+          "airingAt": 1813995000
         }
       ]
     }
@@ -1300,6 +1300,7 @@
     "idMal": 57990,
     "title": {
       "romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "english": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
       "native": "ゾンビのあふれた世界で俺だけが襲われない"
     },
     "format": "TV",
@@ -1845,9 +1846,9 @@
     "genres": [],
     "seasonYear": 2027,
     "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-hAEKGqiaUF2N.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185697-hAEKGqiaUF2N.jpg",
-      "color": "#5dbbf1"
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-3Y67TXKC8g6f.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185697-3Y67TXKC8g6f.jpg",
+      "color": "#ffae43"
     },
     "isAdult": false,
     "airingSchedule": {
@@ -6049,6 +6050,7 @@
       "Fantasy",
       "Romance"
     ],
+    "duration": 24,
     "seasonYear": 2026,
     "coverImage": {
       "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
@@ -8417,9 +8419,9 @@
     ],
     "seasonYear": 2027,
     "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216624-ZgSowlLTtu3G.png",
-      "color": "#e4bb43"
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-SufAZNFYThbd.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216624-SufAZNFYThbd.jpg",
+      "color": "#0dbbe4"
     },
     "isAdult": false,
     "airingSchedule": {
